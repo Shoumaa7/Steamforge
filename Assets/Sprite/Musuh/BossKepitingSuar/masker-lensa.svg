@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 144 120" width="144" height="120">
+  <title>Masker kaca Kepiting Suar</title>
+  <g fill="white">
+    <path d="M15 39Q24 30 36 28L37 58L15 62L10 60Z"/>
+    <path d="M10 69L37 65L38 101L24 103L14 96Z"/>
+    <path d="M46 29Q73 23 101 28L101 56Q73 49 46 56Z"/>
+    <path d="M46 64Q72 58 102 63L102 99Q73 94 46 100Z"/>
+    <path d="M111 31Q121 37 128 60L111 57Z"/>
+    <path d="M111 65L127 69L121 99L111 101Z"/>
+  </g>
+</svg>

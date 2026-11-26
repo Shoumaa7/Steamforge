@@ -1,0 +1,168 @@
+[
+  {
+    "file": "Music/menu_clockwork.ogg",
+    "source_files": [
+      "WeHaveTimeO_0.ogg"
+    ],
+    "license": "CC0-1.0",
+    "changes": "Converted to Ogg Vorbis; balanced volume.",
+    "sha256": "a2a37a6cdde3cb1a50033f85bda0220e24cc8f178d6b38692ca472e1861f6d74"
+  },
+  {
+    "file": "Music/level_steampunk.ogg",
+    "source_files": [
+      "allin.flac"
+    ],
+    "license": "CC0-1.0",
+    "changes": "Converted to Ogg Vorbis; balanced volume.",
+    "sha256": "86ad2e751c2d214b265e511d41062125965b821a27253d9a7d290ca1020e2c7e"
+  },
+  {
+    "file": "Ambience/steam_boiler.ogg",
+    "source_files": [
+      "generator_loop.wav"
+    ],
+    "license": "CC0-1.0",
+    "changes": "Crossfaded wraparound seam; peak normalized; encoded as a looping Ogg Vorbis asset.",
+    "sha256": "f66b917a4612f3b52f3338632413058bd4c644e9190a50f299dd50560eff89f8"
+  },
+  {
+    "file": "Ambience/harbor_waves.ogg",
+    "source_files": [
+      "wave_01_cc0-18363__jasinski__alkaibeach.flac"
+    ],
+    "license": "CC0-1.0",
+    "changes": "Crossfaded wraparound seam; peak normalized; encoded as a looping Ogg Vorbis asset.",
+    "sha256": "b2b3fd5e769bc71e2f88b8f77a701b287f509db6e621991f302d8577ba6d2eb4"
+  },
+  {
+    "file": "SFX/ui_click.ogg",
+    "source_files": [
+      "rpg-audio/Audio/metalClick.ogg"
+    ],
+    "license": "CC0-1.0",
+    "changes": "Unmodified original Ogg; playback gain is set in Godot.",
+    "sha256": "9851a69d0c613e13bceef08060ecc4148f098ef487927cbebe270d642398a3b3"
+  },
+  {
+    "file": "SFX/ui_hover.ogg",
+    "source_files": [
+      "interface-sounds/Audio/tick_001.ogg"
+    ],
+    "license": "CC0-1.0",
+    "changes": "Unmodified original Ogg; playback gain is set in Godot.",
+    "sha256": "9d057b918024c787bbe6c00beed13a7ef72a3fa0c259add3cef36582792f4230"
+  },
+  {
+    "file": "SFX/jump.ogg",
+    "source_files": [
+      "rpg-audio/Audio/cloth1.ogg"
+    ],
+    "license": "CC0-1.0",
+    "changes": "Unmodified original Ogg; playback gain is set in Godot.",
+    "sha256": "ddb93a3671233f95da0e0b10367f082f7eb42fa6caaddcf776410aa8833c747d"
+  },
+  {
+    "file": "SFX/attack.ogg",
+    "source_files": [
+      "rpg-audio/Audio/knifeSlice.ogg"
+    ],
+    "license": "CC0-1.0",
+    "changes": "Unmodified original Ogg; playback gain is set in Godot.",
+    "sha256": "4cd96dc630bed9840c15f1dd2306da2cc56a4da26a5d3f1a03c5a7265ac5e54f"
+  },
+  {
+    "file": "SFX/hurt.ogg",
+    "source_files": [
+      "impact-sounds/Audio/impactPunch_medium_000.ogg"
+    ],
+    "license": "CC0-1.0",
+    "changes": "Unmodified original Ogg; playback gain is set in Godot.",
+    "sha256": "486988aa2d6440ffc4c62a0e8ccf3c23673ba84424bd4723378d451b7255eb5c"
+  },
+  {
+    "file": "SFX/land.ogg",
+    "source_files": [
+      "impact-sounds/Audio/impactMetal_light_000.ogg"
+    ],
+    "license": "CC0-1.0",
+    "changes": "Unmodified original Ogg; playback gain is set in Godot.",
+    "sha256": "33b5e6e37c6e9d54e07bf5a89b12c76e879f40c1ea83cdd82714df1d6f9fec6d"
+  },
+  {
+    "file": "SFX/mechanism_stop.ogg",
+    "source_files": [
+      "rpg-audio/Audio/metalLatch.ogg"
+    ],
+    "license": "CC0-1.0",
+    "changes": "Unmodified original Ogg; playback gain is set in Godot.",
+    "sha256": "ba9ba60b172b3ebc131a940f25793cd2e207aca7af73dc80d637277f060f1708"
+  },
+  {
+    "file": "SFX/success.ogg",
+    "source_files": [
+      "music-jingles/Audio/Steel jingles/jingles_STEEL00.ogg"
+    ],
+    "license": "CC0-1.0",
+    "changes": "Unmodified original Ogg; playback gain is set in Godot.",
+    "sha256": "8799eb726d784ae0aa1a9df80648a873ac60015bc00aea12c8e2dd1431a2bd7d"
+  },
+  {
+    "file": "SFX/failure.ogg",
+    "source_files": [
+      "music-jingles/Audio/Steel jingles/jingles_STEEL15.ogg"
+    ],
+    "license": "CC0-1.0",
+    "changes": "Unmodified original Ogg; playback gain is set in Godot.",
+    "sha256": "764db253add93d5824a9329faceeb4247e10cf49a4e4e1653a46fa366d5b2138"
+  },
+  {
+    "file": "SFX/projectile_impact.ogg",
+    "source_files": [
+      "sci-fi-sounds/Audio/explosionCrunch_000.ogg"
+    ],
+    "license": "CC0-1.0",
+    "changes": "Unmodified original Ogg; playback gain is set in Godot.",
+    "sha256": "4b597d658d0ae101f0a030fbeea5fc3a4292ab85f017470a8254a8e7959cbd69"
+  },
+  {
+    "file": "SFX/footstep_metal_0.ogg",
+    "source_files": [
+      "impact-sounds/Audio/footstep_concrete_000.ogg",
+      "impact-sounds/Audio/impactPlate_light_000.ogg"
+    ],
+    "license": "CC0-1.0",
+    "changes": "Mixed concrete footstep and quiet metal plate resonance; trimmed and faded tail.",
+    "sha256": "3558b05d86ed9450675007a389873efbe4bcb88b2285ab0b023710b409ef7f43"
+  },
+  {
+    "file": "SFX/footstep_metal_1.ogg",
+    "source_files": [
+      "impact-sounds/Audio/footstep_concrete_001.ogg",
+      "impact-sounds/Audio/impactPlate_light_001.ogg"
+    ],
+    "license": "CC0-1.0",
+    "changes": "Mixed concrete footstep and quiet metal plate resonance; trimmed and faded tail.",
+    "sha256": "8009147e721f93d4887e8a15ec17ba50d22bb9f51f0d8e7b4447974e16015b6a"
+  },
+  {
+    "file": "SFX/footstep_metal_2.ogg",
+    "source_files": [
+      "impact-sounds/Audio/footstep_concrete_002.ogg",
+      "impact-sounds/Audio/impactPlate_light_002.ogg"
+    ],
+    "license": "CC0-1.0",
+    "changes": "Mixed concrete footstep and quiet metal plate resonance; trimmed and faded tail.",
+    "sha256": "d1e74c95a5a5f26d189248122bf5aa68e4876fff3ef22c12062ef12e628a7980"
+  },
+  {
+    "file": "SFX/steam_cannon.ogg",
+    "source_files": [
+      "sci-fi-sounds/Audio/laserLarge_002.ogg",
+      "rpg-audio/Audio/metalLatch.ogg"
+    ],
+    "license": "CC0-1.0",
+    "changes": "Lowered pitch and low-pass filter; blended mechanical latch; limited peak and faded tail.",
+    "sha256": "dc638393cace8890267b486fd647b8a0463472fd21918aed93b0ac12616080da"
+  }
+]

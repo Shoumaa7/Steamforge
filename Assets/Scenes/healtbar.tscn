@@ -1,0 +1,79 @@
+[gd_scene format=3 uid="uid://brkk63a7wdk0y"]
+
+[ext_resource type="Texture2D" uid="uid://vh0gmpnx6s6w" path="res://Assets/Sprite/UI/Healthbar/BarClip.png" id="1_8tqkr"]
+[ext_resource type="Script" uid="uid://bjbhf1xhxj6g2" path="res://Assets/Scripts/healtbar.gd" id="1_e4gmu"]
+[ext_resource type="Texture2D" uid="uid://b2mo7dxek1376" path="res://Assets/Sprite/UI/Healthbar/BarTip.png" id="2_c88wu"]
+[ext_resource type="Texture2D" uid="uid://c2j07eg2pkqi7" path="res://Assets/Sprite/UI/Healthbar/hb-bg.png" id="2_i8bfe"]
+[ext_resource type="Texture2D" uid="uid://c8f42h5dfesqx" path="res://Assets/Sprite/UI/Healthbar/healthbar.png" id="3_e4gmu"]
+[ext_resource type="FontFile" uid="uid://b5lotbfhngmux" path="res://Assets/Font/CakraFetch/ChakraPetch-Bold.ttf" id="4_c88wu"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_8tqkr"]
+font = ExtResource("4_c88wu")
+font_size = 120
+font_color = Color(1, 0.9098039, 0.7607843, 1)
+outline_size = 14
+outline_color = Color(0.11764706, 0.078431375, 0.07058824, 1)
+
+[node name="Healtbar" type="Control" unique_id=1732935291]
+layout_mode = 3
+anchors_preset = 0
+offset_left = -34.305
+offset_top = -53.515
+offset_right = 5.6949997
+offset_bottom = -13.514999
+scale = Vector2(0.2, 0.2)
+script = ExtResource("1_e4gmu")
+
+[node name="Frame2" type="TextureRect" parent="." unique_id=311831385]
+texture_filter = 1
+layout_mode = 0
+offset_left = 155.99998
+offset_top = 52.000015
+offset_right = 2076.0
+offset_bottom = 1132.0
+scale = Vector2(0.9, 0.9)
+texture = ExtResource("2_i8bfe")
+
+[node name="BarClip" type="Control" parent="." unique_id=2102787804]
+clip_contents = true
+anchors_preset = 0
+offset_left = 20.0
+offset_right = 1582.0
+offset_bottom = 1080.0
+
+[node name="FillBar" type="TextureRect" parent="BarClip" unique_id=433896066]
+texture_filter = 1
+layout_mode = 0
+offset_right = 1920.0
+offset_bottom = 1080.0
+texture = ExtResource("1_8tqkr")
+
+[node name="BarTip" type="TextureRect" parent="." unique_id=476112440]
+texture_filter = 1
+layout_mode = 0
+offset_left = 20.0
+offset_right = 1940.0
+offset_bottom = 1080.0
+texture = ExtResource("2_c88wu")
+
+[node name="Frame" type="TextureRect" parent="." unique_id=1249899104]
+texture_filter = 1
+layout_mode = 0
+offset_left = 156.0
+offset_top = 52.0
+offset_right = 2076.0
+offset_bottom = 1132.0
+scale = Vector2(0.9, 0.9)
+texture = ExtResource("3_e4gmu")
+
+[node name="HPLabel" type="Label" parent="." unique_id=1869695289]
+layout_mode = 0
+offset_left = 292.0
+offset_top = 368.0
+offset_right = 602.0
+offset_bottom = 678.0
+theme_override_font_sizes/font_size = 140
+text = "10"
+label_settings = SubResource("LabelSettings_8tqkr")
+horizontal_alignment = 1
+vertical_alignment = 1

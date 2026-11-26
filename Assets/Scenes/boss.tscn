@@ -1,0 +1,206 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://Assets/Scripts/boss_kepiting_suar.gd" id="1_boss"]
+[ext_resource type="Script" path="res://Assets/Scripts/boss_bagian.gd" id="2_bagian"]
+[ext_resource type="PackedScene" uid="uid://cgediatxvsmql" path="res://Assets/Scenes/player.tscn" id="3_player"]
+[ext_resource type="PackedScene" uid="uid://csu7d0trpw3dh" path="res://Assets/Scenes/game_over.tscn" id="4_gameover"]
+
+[sub_resource type="RectangleShape2D" id="Bentuk_Lantai"]
+size = Vector2(3000, 200)
+
+[sub_resource type="RectangleShape2D" id="Bentuk_Dinding"]
+size = Vector2(100, 1600)
+
+[sub_resource type="RectangleShape2D" id="Bentuk_Capit"]
+size = Vector2(160, 150)
+
+[sub_resource type="RectangleShape2D" id="Bentuk_Turbin"]
+size = Vector2(120, 120)
+
+[sub_resource type="RectangleShape2D" id="Bentuk_Pipa"]
+size = Vector2(100, 150)
+
+[sub_resource type="RectangleShape2D" id="Bentuk_Lampu"]
+size = Vector2(140, 140)
+
+[node name="BossArena" type="Node2D"]
+
+[node name="Latar" type="Polygon2D" parent="."]
+z_index = -10
+color = Color(0.07, 0.12, 0.16, 1)
+polygon = PackedVector2Array(-700, -900, 2700, -900, 2700, 900, -700, 900)
+
+[node name="Lantai" type="StaticBody2D" parent="."]
+position = Vector2(1000, 518)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Lantai"]
+shape = SubResource("Bentuk_Lantai")
+
+[node name="Tampilan" type="Polygon2D" parent="Lantai"]
+color = Color(0.18, 0.25, 0.29, 1)
+polygon = PackedVector2Array(-1500, -100, 1500, -100, 1500, 100, -1500, 100)
+
+[node name="Tepi" type="Polygon2D" parent="Lantai"]
+color = Color(0.45, 0.35, 0.2, 1)
+polygon = PackedVector2Array(-1500, -100, 1500, -100, 1500, -90, -1500, -90)
+
+[node name="DindingKiri" type="StaticBody2D" parent="."]
+position = Vector2(-350, -100)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="DindingKiri"]
+shape = SubResource("Bentuk_Dinding")
+
+[node name="DindingKanan" type="StaticBody2D" parent="."]
+position = Vector2(2350, -100)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="DindingKanan"]
+shape = SubResource("Bentuk_Dinding")
+
+[node name="Player" parent="." node_paths=PackedStringArray("game_over_ui") instance=ExtResource("3_player")]
+position = Vector2(150, 0)
+game_over_ui = NodePath("../GameOver")
+stun_duration = 1.0
+
+[node name="Boss" type="Node2D" parent="."]
+position = Vector2(1500, 418)
+script = ExtResource("1_boss")
+
+[node name="Visual" type="Node2D" parent="Boss"]
+z_index = -1
+
+[node name="Kaki1" type="Polygon2D" parent="Boss/Visual"]
+color = Color(0.12, 0.18, 0.24, 1)
+polygon = PackedVector2Array(-298, -150, -262, -150, -202, 0, -238, 0)
+
+[node name="Kaki2" type="Polygon2D" parent="Boss/Visual"]
+color = Color(0.12, 0.18, 0.24, 1)
+polygon = PackedVector2Array(-188, -150, -152, -150, -92, 0, -128, 0)
+
+[node name="Kaki3" type="Polygon2D" parent="Boss/Visual"]
+color = Color(0.12, 0.18, 0.24, 1)
+polygon = PackedVector2Array(-78, -150, -42, -150, 18, 0, -18, 0)
+
+[node name="Kaki4" type="Polygon2D" parent="Boss/Visual"]
+color = Color(0.12, 0.18, 0.24, 1)
+polygon = PackedVector2Array(42, -150, 78, -150, 138, 0, 102, 0)
+
+[node name="Kaki5" type="Polygon2D" parent="Boss/Visual"]
+color = Color(0.12, 0.18, 0.24, 1)
+polygon = PackedVector2Array(152, -150, 188, -150, 248, 0, 212, 0)
+
+[node name="Kaki6" type="Polygon2D" parent="Boss/Visual"]
+color = Color(0.12, 0.18, 0.24, 1)
+polygon = PackedVector2Array(262, -150, 298, -150, 358, 0, 322, 0)
+
+[node name="Badan" type="Polygon2D" parent="Boss/Visual"]
+color = Color(0.16, 0.27, 0.35, 1)
+polygon = PackedVector2Array(-340, -170, -260, -300, 220, -330, 340, -230, 300, -150, -300, -150)
+
+[node name="Garis" type="Polygon2D" parent="Boss/Visual"]
+color = Color(0.85, 0.8, 0.6, 1)
+polygon = PackedVector2Array(-160, -300, -80, -300, 0, -235, 80, -300, 160, -300, 0, -170)
+
+[node name="Menara" type="Polygon2D" parent="Boss/Visual"]
+color = Color(0.1, 0.16, 0.21, 1)
+polygon = PackedVector2Array(-55, -325, 55, -325, 28, -430, -28, -430)
+
+[node name="Kabut" type="Polygon2D" parent="Boss"]
+visible = false
+z_index = 1
+color = Color(0.75, 0.85, 0.9, 0.92)
+polygon = PackedVector2Array(-440, -540, 440, -540, 440, -60, -440, -60)
+
+[node name="Bagian" type="Node2D" parent="Boss"]
+
+[node name="Capit" type="StaticBody2D" parent="Boss/Bagian"]
+position = Vector2(-340, -95)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_bagian")
+nama = &"capit"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Boss/Bagian/Capit"]
+shape = SubResource("Bentuk_Capit")
+
+[node name="Tampilan" type="Polygon2D" parent="Boss/Bagian/Capit"]
+color = Color(0.55, 0.38, 0.22, 1)
+polygon = PackedVector2Array(-75, -30, 30, -65, 75, -20, 30, 15, -75, 45, -20, -5)
+
+[node name="Turbin" type="StaticBody2D" parent="Boss/Bagian"]
+position = Vector2(0, -110)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_bagian")
+nama = &"turbin"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Boss/Bagian/Turbin"]
+shape = SubResource("Bentuk_Turbin")
+
+[node name="Tampilan" type="Polygon2D" parent="Boss/Bagian/Turbin"]
+color = Color(0.45, 0.3, 0.25, 1)
+polygon = PackedVector2Array(55, 0, 39, 39, 0, 55, -39, 39, -55, 0, -39, -39, 0, -55, 39, -39)
+
+[node name="Inti" type="Polygon2D" parent="Boss/Bagian/Turbin"]
+color = Color(0.15, 0.12, 0.12, 1)
+polygon = PackedVector2Array(22, 0, 16, 16, 0, 22, -16, 16, -22, 0, -16, -16, 0, -22, 16, -16)
+
+[node name="Pipa" type="StaticBody2D" parent="Boss/Bagian"]
+position = Vector2(330, -95)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_bagian")
+nama = &"pipa"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Boss/Bagian/Pipa"]
+shape = SubResource("Bentuk_Pipa")
+
+[node name="Tampilan" type="Polygon2D" parent="Boss/Bagian/Pipa"]
+color = Color(0.3, 0.55, 0.45, 1)
+polygon = PackedVector2Array(-28, -70, 28, -70, 28, 60, -28, 60)
+
+[node name="Tutup" type="Polygon2D" parent="Boss/Bagian/Pipa"]
+color = Color(0.7, 0.45, 0.2, 1)
+polygon = PackedVector2Array(-40, -85, 40, -85, 40, -65, -40, -65)
+
+[node name="Lampu" type="StaticBody2D" parent="Boss/Bagian"]
+z_index = 2
+position = Vector2(0, -470)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_bagian")
+nama = &"lampu"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Boss/Bagian/Lampu"]
+shape = SubResource("Bentuk_Lampu")
+
+[node name="Rangka" type="Polygon2D" parent="Boss/Bagian/Lampu"]
+color = Color(0.12, 0.17, 0.22, 1)
+polygon = PackedVector2Array(74, 0, 52, 52, 0, 74, -52, 52, -74, 0, -52, -52, 0, -74, 52, -52)
+
+[node name="Cahaya" type="Polygon2D" parent="Boss/Bagian/Lampu"]
+color = Color(0.22, 0.2, 0.2, 1)
+polygon = PackedVector2Array(60, 0, 42, 42, 0, 60, -42, 42, -60, 0, -42, -42, 0, -60, 42, -42)
+
+[node name="Pelat" type="Node2D" parent="Boss"]
+visible = false
+
+[node name="PelatMerah" type="Polygon2D" parent="Boss/Pelat"]
+z_index = 1
+position = Vector2(-900, 0)
+color = Color(1, 0.25, 0.2, 1)
+polygon = PackedVector2Array(-90, -18, 90, -18, 90, 0, -90, 0)
+
+[node name="PelatBiru" type="Polygon2D" parent="Boss/Pelat"]
+z_index = 1
+position = Vector2(-650, 0)
+color = Color(0.3, 0.65, 1, 1)
+polygon = PackedVector2Array(-90, -18, 90, -18, 90, 0, -90, 0)
+
+[node name="PelatKuning" type="Polygon2D" parent="Boss/Pelat"]
+z_index = 1
+position = Vector2(-400, 0)
+color = Color(1, 0.8, 0.2, 1)
+polygon = PackedVector2Array(-90, -18, 90, -18, 90, 0, -90, 0)
+
+[node name="GameOver" parent="." instance=ExtResource("4_gameover")]
+visible = false

@@ -1,0 +1,22 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://Assets/Scripts/gerbang_berkunci.gd" id="1_gerbang"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_dekat"]
+size = Vector2(168, 636)
+
+[node name="GerbangBerkunci" type="StaticBody2D" groups=["mekanik"]]
+script = ExtResource("1_gerbang")
+
+[node name="LubangKunci" type="Sprite2D" parent="."]
+texture_filter = 2
+position = Vector2(0, -237)
+scale = Vector2(0.68, 0.68)
+
+[node name="JangkauanKunci" type="Area2D" parent="."]
+collision_layer = 0
+monitorable = false
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="JangkauanKunci"]
+position = Vector2(0, -318)
+shape = SubResource("RectangleShape2D_dekat")

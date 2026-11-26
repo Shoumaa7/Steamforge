@@ -1,0 +1,16 @@
+# Folder cache lokal Godot 4
+.godot/
+
+# Folder cache lokal Godot 3 (opsional jika pakai Godot 3)
+.import/
+
+# File hasil export/build game
+*.exe
+*.apk
+*.aab
+*.pck
+*.zip
+
+# File sistem operasi
+.DS_Store
+Thumbs.db

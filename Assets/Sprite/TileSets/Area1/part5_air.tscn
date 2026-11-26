@@ -1,0 +1,11 @@
+[gd_scene format=4 uid="uid://4qhu3o2bpdxe"]
+
+[ext_resource type="TileSet" uid="uid://cx5ad0n1paqdp" path="res://Assets/Sprite/TileSets/Area1/area1.tres" id="1_qa27k"]
+
+[node name="AirPart5" type="TileMapLayer" unique_id=1986543214]
+texture_filter = 1
+position = Vector2(0, -17)
+tile_map_data = PackedByteArray("AAAAAAAABAAAAAAAAAABAAAABAABAAAAAAACAAAABAABAAAAABADAAAABAAAAAAAABAAAAEABAAAAAEAAAABAAEABAABAAEAAAACAAEABAABAAEAABADAAEABAAAAAEAABAAAAIABAAAAAEAACABAAIABAABAAEAACACAAIABAABAAEAADADAAIABAAAAAEAADAAAAMABAAAAAEAAAABAAMABAABAAEAAAACAAMABAABAAEAABADAAMABAAAAAEAABA=")
+tile_set = ExtResource("1_qa27k")
+collision_enabled = false
+navigation_enabled = false

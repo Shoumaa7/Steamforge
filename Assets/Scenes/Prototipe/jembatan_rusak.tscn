@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://e11d1xg2tc3t"]
+
+[ext_resource type="Script" uid="uid://b44qfgpy7q160" path="res://Assets/Scripts/Prototipe/jembatan_rusak.gd" id="1_skrip"]
+[ext_resource type="PackedScene" uid="uid://cgediatxvsmql" path="res://Assets/Scenes/player.tscn" id="2_player"]
+
+[node name="JembatanRusak" type="Node2D" unique_id=1510280595]
+script = ExtResource("1_skrip")
+
+[node name="Player" parent="." unique_id=186704496 instance=ExtResource("2_player")]
+position = Vector2(-616, -22)

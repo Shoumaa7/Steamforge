@@ -1,0 +1,15 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://Assets/Scripts/titik_victory_ui.gd" id="1_victory_ui"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_victory_ui"]
+size = Vector2(160, 600)
+
+[node name="TitikVictoryUI" type="Area2D"]
+collision_layer = 0
+monitorable = false
+script = ExtResource("1_victory_ui")
+
+[node name="Bentuk" type="CollisionShape2D" parent="."]
+position = Vector2(0, -300)
+shape = SubResource("RectangleShape2D_victory_ui")

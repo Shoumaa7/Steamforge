@@ -1,0 +1,291 @@
+[gd_scene format=3 uid="uid://cp38xqfogg61r"]
+
+[ext_resource type="Script" uid="uid://dd2gr0tkcfrk0" path="res://Assets/Scripts/tantangan_dekomposisi.gd" id="1_tantangan"]
+[ext_resource type="Script" uid="uid://tmcc74pmycpm" path="res://Assets/Scripts/stasiun_dekomposisi.gd" id="2_stasiun"]
+[ext_resource type="Script" uid="uid://beu2beh57vhrf" path="res://Assets/Scripts/steamcrab_servis.gd" id="3_robot"]
+[ext_resource type="Script" uid="uid://iym2ig4omr0k" path="res://Assets/Scripts/titik_servis_steamcrab.gd" id="4_titik"]
+[ext_resource type="Texture2D" uid="uid://3gr50wyhue7w" path="res://Assets/Sprite/Objek/StasiunDekomposisi/panel-daya.png" id="5_konsol"]
+[ext_resource type="Texture2D" uid="uid://c3cfe8s35jmmr" path="res://Assets/Sprite/Objek/StasiunDekomposisi/troli-modul.png" id="6_rak"]
+[ext_resource type="PackedScene" uid="uid://b1584shosa2ri" path="res://Assets/Scenes/Musuh/kepiting.tscn" id="7_kepiting"]
+[ext_resource type="Texture2D" uid="uid://bjk4vj310e0pg" path="res://Assets/Sprite/Objek/StasiunDekomposisi/dudukan-modul.png" id="8_sendi"]
+[ext_resource type="Texture2D" uid="uid://eu353vgvtpnr" path="res://Assets/Sprite/Objek/StasiunDekomposisi/katup-tekanan.png" id="9_katup"]
+[ext_resource type="PackedScene" path="res://Assets/Scenes/Mekanik/steam_vent.tscn" id="10_ventilasi"]
+[ext_resource type="Script" uid="uid://dei3apugcgua1" path="res://Assets/Scripts/jalur_relai_steamcrab.gd" id="11_jalur"]
+[ext_resource type="Texture2D" uid="uid://bplishy3dctqi" path="res://Assets/Sprite/Objek/StasiunDekomposisi/modul-penggerak.png" id="12_modul"]
+[ext_resource type="Texture2D" uid="uid://b527y4odl5dlc" path="res://Assets/Sprite/TileSets/Area1/part3.png" id="13_tile"]
+[ext_resource type="PackedScene" path="res://Assets/Sprite/Objek/Penanda/KunciEmpatPilar/penunjuk-dekomposisi.tscn" id="14_penanda"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_titik"]
+size = Vector2(268, 234)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_kabinet"]
+size = Vector2(310, 250)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_pijakan"]
+atlas = ExtResource("13_tile")
+region = Rect2(768, 652, 384, 101)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_pijakan"]
+size = Vector2(290, 56)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_rak"]
+size = Vector2(208, 154)
+
+[node name="TantanganDekomposisi" type="Node2D" unique_id=1902058381]
+texture_filter = 1
+script = ExtResource("1_tantangan")
+
+[node name="ArahBengkel" parent="." unique_id=1612838103 instance=ExtResource("14_penanda")]
+position = Vector2(-591, 0)
+scale = Vector2(0.76, 0.76)
+
+[node name="JalurRelai" type="Node2D" parent="." unique_id=875050436 node_paths=PackedStringArray("relai_a", "relai_b", "terminal")]
+script = ExtResource("11_jalur")
+relai_a = NodePath("../RelaiA")
+relai_b = NodePath("../RelaiB")
+terminal = NodePath("../TerminalCapit")
+
+[node name="PipaBoiler" type="Line2D" parent="." unique_id=1453967238]
+points = PackedVector2Array(5115, -43, 5200, -43, 5250, -20, 5775, -20, 5825, -43, 6090, -43, 6140, -20, 6640, -20, 6690, -43, 6740, -43)
+width = 22.0
+default_color = Color(0.08, 0.13, 0.15, 1)
+joint_mode = 1
+
+[node name="LapisanTembaga" type="Line2D" parent="PipaBoiler" unique_id=1499366632]
+points = PackedVector2Array(5115, -43, 5200, -43, 5250, -20, 5775, -20, 5825, -43, 6090, -43, 6140, -20, 6640, -20, 6690, -43, 6740, -43)
+default_color = Color(0.66, 0.39, 0.22, 1)
+joint_mode = 1
+
+[node name="Konsol" type="Area2D" parent="." unique_id=2108867189]
+collision_layer = 0
+monitorable = false
+script = ExtResource("4_titik")
+judul = "Bedah Steamcrab"
+tekstur = ExtResource("5_konsol")
+
+[node name="Bentuk" type="CollisionShape2D" parent="Konsol" unique_id=862442847]
+position = Vector2(0, -118)
+shape = SubResource("RectangleShape2D_titik")
+
+[node name="Sendi" type="Area2D" parent="." unique_id=1413948787]
+position = Vector2(496, 0)
+collision_layer = 0
+monitorable = false
+script = ExtResource("4_titik")
+jenis = 1
+judul = "Sendi Steamcrab"
+tekstur = ExtResource("8_sendi")
+
+[node name="Bentuk" type="CollisionShape2D" parent="Sendi" unique_id=1695012829]
+position = Vector2(0, -118)
+shape = SubResource("RectangleShape2D_titik")
+
+[node name="KabinetKunci" type="Area2D" parent="." unique_id=253941305]
+position = Vector2(770, 0)
+collision_layer = 0
+monitorable = false
+script = ExtResource("2_stasiun")
+jenis = 7
+judul = "Kunci Dekomposisi"
+
+[node name="Bentuk" type="CollisionShape2D" parent="KabinetKunci" unique_id=343753704]
+position = Vector2(0, -125)
+shape = SubResource("RectangleShape2D_kabinet")
+
+[node name="Steamcrab" type="Node2D" parent="." unique_id=9898107]
+position = Vector2(265, 0)
+scale = Vector2(1.55, 1.55)
+script = ExtResource("3_robot")
+
+[node name="MuatanPemain" type="Sprite2D" parent="." unique_id=1687900651]
+visible = false
+z_index = 3
+scale = Vector2(0.72, 0.72)
+texture = ExtResource("12_modul")
+
+[node name="Panggung" type="Node2D" parent="." unique_id=1797509513]
+
+[node name="AnakTangga" type="StaticBody2D" parent="Panggung" unique_id=1960770368]
+position = Vector2(1450, -129)
+
+[node name="Pijakan" type="Sprite2D" parent="Panggung/AnakTangga" unique_id=2131266276]
+position = Vector2(0, 28)
+scale = Vector2(0.755, 0.755)
+texture = SubResource("AtlasTexture_pijakan")
+
+[node name="Bentuk" type="CollisionShape2D" parent="Panggung/AnakTangga" unique_id=1636909216]
+position = Vector2(0, 28)
+shape = SubResource("RectangleShape2D_pijakan")
+one_way_collision = true
+
+[node name="RakAtas" type="StaticBody2D" parent="Panggung" unique_id=31085887]
+position = Vector2(1830, -258)
+
+[node name="Pijakan" type="Sprite2D" parent="Panggung/RakAtas" unique_id=8376977]
+position = Vector2(0, 28)
+scale = Vector2(0.755, 0.755)
+texture = SubResource("AtlasTexture_pijakan")
+
+[node name="Bentuk" type="CollisionShape2D" parent="Panggung/RakAtas" unique_id=876678796]
+position = Vector2(0, 28)
+shape = SubResource("RectangleShape2D_pijakan")
+one_way_collision = true
+
+[node name="TanggaTimur" type="StaticBody2D" parent="Panggung" unique_id=1015957168]
+position = Vector2(2210, -129)
+
+[node name="Pijakan" type="Sprite2D" parent="Panggung/TanggaTimur" unique_id=1658503416]
+position = Vector2(0, 28)
+scale = Vector2(0.755, 0.755)
+texture = SubResource("AtlasTexture_pijakan")
+
+[node name="Bentuk" type="CollisionShape2D" parent="Panggung/TanggaTimur" unique_id=1964002140]
+position = Vector2(0, 28)
+shape = SubResource("RectangleShape2D_pijakan")
+one_way_collision = true
+
+[node name="RakModul" type="Area2D" parent="." unique_id=42504832]
+position = Vector2(1830, -258)
+collision_layer = 0
+monitorable = false
+script = ExtResource("4_titik")
+jenis = 2
+judul = "Rak Modul Kaki"
+tekstur = ExtResource("6_rak")
+
+[node name="Bentuk" type="CollisionShape2D" parent="RakModul" unique_id=2059754093]
+position = Vector2(0, -90)
+shape = SubResource("RectangleShape2D_rak")
+
+[node name="SemburanRak" parent="." unique_id=968144123 instance=ExtResource("10_ventilasi")]
+z_index = 1
+position = Vector2(1160, 0)
+collision_layer = 0
+monitorable = false
+jeda = 2.25
+peringatan = 0.58
+durasi = 1.2
+tinggi = 205.0
+lebar_zona = 100.0
+
+[node name="RelaiA" type="Area2D" parent="." unique_id=627868038]
+position = Vector2(2860, 0)
+collision_layer = 0
+monitorable = false
+script = ExtResource("4_titik")
+jenis = 3
+judul = "Relai Capit A"
+tekstur = ExtResource("5_konsol")
+
+[node name="Bentuk" type="CollisionShape2D" parent="RelaiA" unique_id=2003858420]
+position = Vector2(0, -118)
+shape = SubResource("RectangleShape2D_titik")
+
+[node name="RelaiB" type="Area2D" parent="." unique_id=563015663]
+position = Vector2(3640, 0)
+collision_layer = 0
+monitorable = false
+script = ExtResource("4_titik")
+jenis = 4
+judul = "Relai Capit B"
+tekstur = ExtResource("5_konsol")
+
+[node name="Bentuk" type="CollisionShape2D" parent="RelaiB" unique_id=244481024]
+position = Vector2(0, -118)
+shape = SubResource("RectangleShape2D_titik")
+
+[node name="TerminalCapit" type="Area2D" parent="." unique_id=156853357]
+position = Vector2(4380, 0)
+collision_layer = 0
+monitorable = false
+script = ExtResource("4_titik")
+jenis = 5
+judul = "Terminal Capit"
+tekstur = ExtResource("5_konsol")
+
+[node name="Bentuk" type="CollisionShape2D" parent="TerminalCapit" unique_id=1981152247]
+position = Vector2(0, -118)
+shape = SubResource("RectangleShape2D_titik")
+
+[node name="Suplai" type="Area2D" parent="." unique_id=2059909402]
+position = Vector2(5050, 0)
+collision_layer = 0
+monitorable = false
+script = ExtResource("4_titik")
+jenis = 6
+judul = "Katup Suplai"
+tekstur = ExtResource("9_katup")
+
+[node name="Bentuk" type="CollisionShape2D" parent="Suplai" unique_id=1552368042]
+position = Vector2(0, -118)
+shape = SubResource("RectangleShape2D_titik")
+
+[node name="Buang" type="Area2D" parent="." unique_id=2135254394]
+position = Vector2(5950, 0)
+collision_layer = 0
+monitorable = false
+script = ExtResource("4_titik")
+jenis = 7
+judul = "Katup Buang"
+tekstur = ExtResource("9_katup")
+
+[node name="Bentuk" type="CollisionShape2D" parent="Buang" unique_id=1384026269]
+position = Vector2(0, -118)
+shape = SubResource("RectangleShape2D_titik")
+
+[node name="Manometer" type="Area2D" parent="." unique_id=363818700]
+position = Vector2(6800, 0)
+collision_layer = 0
+monitorable = false
+script = ExtResource("4_titik")
+jenis = 8
+judul = "Manometer Boiler"
+tekstur = ExtResource("9_katup")
+
+[node name="Bentuk" type="CollisionShape2D" parent="Manometer" unique_id=1269525998]
+position = Vector2(0, -118)
+shape = SubResource("RectangleShape2D_titik")
+
+[node name="VentilasiBoiler" type="Node2D" parent="." unique_id=450030058]
+
+[node name="BocorBarat" parent="VentilasiBoiler" unique_id=2111791824 instance=ExtResource("10_ventilasi")]
+z_index = 1
+position = Vector2(5500, 0)
+collision_layer = 0
+monitorable = false
+jeda = 1.85
+peringatan = 0.58
+durasi = 1.22
+fase = 0.95
+tinggi = 230.0
+lebar_zona = 100.0
+
+[node name="BocorTimur" parent="VentilasiBoiler" unique_id=236502697 instance=ExtResource("10_ventilasi")]
+z_index = 1
+position = Vector2(6420, 0)
+collision_layer = 0
+monitorable = false
+jeda = 1.95
+peringatan = 0.58
+durasi = 1.3
+fase = 2.7
+tinggi = 245.0
+lebar_zona = 100.0
+
+[node name="PenjagaRak" parent="." unique_id=1100547638 groups=["enemy"] instance=ExtResource("7_kepiting")]
+position = Vector2(2410, -76)
+scale = Vector2(0.62, 0.62)
+speed = 62.0
+patrol_distance = 155.0
+shoot_cooldown = 2.9
+kecepatan_proyektil_override = 405.0
+waktu_hidup_proyektil_override = 2.6
+
+[node name="PenjagaBoiler" parent="." unique_id=556165786 groups=["enemy"] instance=ExtResource("7_kepiting")]
+position = Vector2(7552, -76)
+scale = Vector2(0.62, 0.62)
+speed = 58.0
+patrol_distance = 160.0
+shoot_cooldown = 3.6
+kecepatan_proyektil_override = 310.0
+waktu_hidup_proyektil_override = 2.5

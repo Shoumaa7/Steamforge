@@ -1,0 +1,385 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="hud_kontrol.gd" id="1_script"]
+[ext_resource type="Texture2D" path="tombol-a.png" id="2_a"]
+[ext_resource type="Texture2D" path="tombol-d.png" id="3_d"]
+[ext_resource type="Texture2D" path="tombol-spasi.png" id="4_spasi"]
+[ext_resource type="Texture2D" path="bingkai-serangan-kosong.png" id="5_slot"]
+[ext_resource type="FontFile" path="res://Assets/Font/CakraFetch/ChakraPetch-Bold.ttf" id="6_font"]
+[ext_resource type="Texture2D" path="ikon-klik-kiri.png" id="7_klik_kiri"]
+[ext_resource type="Texture2D" path="ikon-klik-kanan.png" id="8_klik_kanan"]
+
+[sub_resource type="Theme" id="Theme_kontrol"]
+default_font = ExtResource("6_font")
+Label/colors/font_color = Color(1, 0.9098039, 0.7607843, 1)
+Label/colors/font_outline_color = Color(0.11764706, 0.078431375, 0.07058824, 1)
+Label/constants/outline_size = 2
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_pesan"]
+content_margin_left = 18.0
+content_margin_top = 8.0
+content_margin_right = 18.0
+content_margin_bottom = 8.0
+bg_color = Color(0.1372549, 0.08235294, 0.0627451, 0.96)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 3
+border_color = Color(0.6862745, 0.4705882, 0.3137255, 1)
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
+corner_detail = 1
+shadow_color = Color(0.07, 0.04, 0.03, 0.55)
+shadow_size = 4
+shadow_offset = Vector2(0, 3)
+
+[node name="HUDKontrol" type="Control"]
+texture_filter = 2
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+theme = SubResource("Theme_kontrol")
+script = ExtResource("1_script")
+
+[node name="Gerak" type="HBoxContainer" parent="."]
+layout_mode = 1
+anchors_preset = 2
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_left = 30.0
+offset_top = -65.0
+offset_right = 258.0
+offset_bottom = -26.0
+grow_vertical = 0
+mouse_filter = 2
+theme_override_constants/separation = 7
+
+[node name="Kiri" type="Control" parent="Gerak"]
+custom_minimum_size = Vector2(54, 39)
+layout_mode = 2
+mouse_filter = 2
+
+[node name="Visual" type="TextureRect" parent="Gerak/Kiri"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+mouse_filter = 2
+texture = ExtResource("2_a")
+expand_mode = 1
+
+[node name="Input" type="Label" parent="Gerak/Kiri/Visual"]
+layout_mode = 0
+offset_left = 25.0
+offset_top = 4.0
+offset_right = 49.0
+offset_bottom = 34.0
+mouse_filter = 2
+theme_override_font_sizes/font_size = 19
+text = "A"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Lompat" type="Control" parent="Gerak"]
+custom_minimum_size = Vector2(106, 39)
+layout_mode = 2
+mouse_filter = 2
+
+[node name="Visual" type="TextureRect" parent="Gerak/Lompat"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+mouse_filter = 2
+texture = ExtResource("4_spasi")
+expand_mode = 1
+
+[node name="Input" type="Label" parent="Gerak/Lompat/Visual"]
+layout_mode = 0
+offset_left = 44.0
+offset_top = 4.0
+offset_right = 96.0
+offset_bottom = 34.0
+mouse_filter = 2
+theme_override_font_sizes/font_size = 16
+text = "SPASI"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Kanan" type="Control" parent="Gerak"]
+custom_minimum_size = Vector2(54, 39)
+layout_mode = 2
+mouse_filter = 2
+
+[node name="Visual" type="TextureRect" parent="Gerak/Kanan"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+mouse_filter = 2
+texture = ExtResource("3_d")
+expand_mode = 1
+
+[node name="Input" type="Label" parent="Gerak/Kanan/Visual"]
+layout_mode = 0
+offset_left = 5.0
+offset_top = 4.0
+offset_right = 29.0
+offset_bottom = 34.0
+mouse_filter = 2
+theme_override_font_sizes/font_size = 19
+text = "D"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Serangan" type="VBoxContainer" parent="."]
+layout_mode = 1
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -186.0
+offset_top = -179.0
+offset_right = -30.0
+offset_bottom = -26.0
+grow_horizontal = 0
+grow_vertical = 0
+mouse_filter = 2
+theme_override_constants/separation = 7
+
+[node name="Mouse" type="HBoxContainer" parent="Serangan"]
+layout_mode = 2
+mouse_filter = 2
+theme_override_constants/separation = 8
+alignment = 2
+
+[node name="KlikKiri" type="Control" parent="Serangan/Mouse"]
+custom_minimum_size = Vector2(67, 73)
+layout_mode = 2
+mouse_filter = 2
+
+[node name="Visual" type="TextureRect" parent="Serangan/Mouse/KlikKiri"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+mouse_filter = 2
+texture = ExtResource("5_slot")
+expand_mode = 1
+
+[node name="IkonKlikKiri" type="TextureRect" parent="Serangan/Mouse/KlikKiri/Visual"]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 16.0
+offset_top = 12.0
+offset_right = 51.0
+offset_bottom = 45.0
+mouse_filter = 2
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Input" type="TextureRect" parent="Serangan/Mouse/KlikKiri/Visual"]
+layout_mode = 0
+offset_left = 25.5
+offset_top = 50.5
+offset_right = 41.5
+offset_bottom = 68.5
+mouse_filter = 2
+texture = ExtResource("7_klik_kiri")
+expand_mode = 1
+
+[node name="KlikKanan" type="Control" parent="Serangan/Mouse"]
+custom_minimum_size = Vector2(67, 73)
+layout_mode = 2
+mouse_filter = 2
+
+[node name="Visual" type="TextureRect" parent="Serangan/Mouse/KlikKanan"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+mouse_filter = 2
+texture = ExtResource("5_slot")
+expand_mode = 1
+
+[node name="IkonKlikKanan" type="TextureRect" parent="Serangan/Mouse/KlikKanan/Visual"]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 16.0
+offset_top = 12.0
+offset_right = 51.0
+offset_bottom = 45.0
+mouse_filter = 2
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Input" type="TextureRect" parent="Serangan/Mouse/KlikKanan/Visual"]
+layout_mode = 0
+offset_left = 25.5
+offset_top = 50.5
+offset_right = 41.5
+offset_bottom = 68.5
+mouse_filter = 2
+texture = ExtResource("8_klik_kanan")
+expand_mode = 1
+
+[node name="Tombol" type="HBoxContainer" parent="Serangan"]
+layout_mode = 2
+mouse_filter = 2
+theme_override_constants/separation = 8
+
+[node name="E" type="Control" parent="Serangan/Tombol"]
+custom_minimum_size = Vector2(67, 73)
+layout_mode = 2
+mouse_filter = 2
+
+[node name="Visual" type="TextureRect" parent="Serangan/Tombol/E"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+mouse_filter = 2
+texture = ExtResource("5_slot")
+expand_mode = 1
+
+[node name="IkonE" type="TextureRect" parent="Serangan/Tombol/E/Visual"]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 16.0
+offset_top = 12.0
+offset_right = 51.0
+offset_bottom = 45.0
+mouse_filter = 2
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Input" type="Label" parent="Serangan/Tombol/E/Visual"]
+layout_mode = 0
+offset_left = 8.0
+offset_top = 50.0
+offset_right = 59.0
+offset_bottom = 69.0
+mouse_filter = 2
+theme_override_font_sizes/font_size = 13
+text = "E"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="StokE" type="Label" parent="Serangan/Tombol/E/Visual"]
+unique_name_in_owner = true
+visible = false
+layout_mode = 0
+offset_left = 18.0
+offset_top = 32.0
+offset_right = 57.0
+offset_bottom = 50.0
+mouse_filter = 2
+theme_override_colors/font_outline_color = Color(0.09, 0.06, 0.05, 1)
+theme_override_constants/outline_size = 5
+theme_override_font_sizes/font_size = 15
+horizontal_alignment = 2
+vertical_alignment = 1
+
+[node name="Q" type="Control" parent="Serangan/Tombol"]
+custom_minimum_size = Vector2(67, 73)
+layout_mode = 2
+mouse_filter = 2
+
+[node name="Visual" type="TextureRect" parent="Serangan/Tombol/Q"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+mouse_filter = 2
+texture = ExtResource("5_slot")
+expand_mode = 1
+
+[node name="IkonQ" type="TextureRect" parent="Serangan/Tombol/Q/Visual"]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 16.0
+offset_top = 12.0
+offset_right = 51.0
+offset_bottom = 45.0
+mouse_filter = 2
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Input" type="Label" parent="Serangan/Tombol/Q/Visual"]
+layout_mode = 0
+offset_left = 8.0
+offset_top = 50.0
+offset_right = 59.0
+offset_bottom = 69.0
+mouse_filter = 2
+theme_override_font_sizes/font_size = 13
+text = "Q"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="StokQ" type="Label" parent="Serangan/Tombol/Q/Visual"]
+unique_name_in_owner = true
+visible = false
+layout_mode = 0
+offset_left = 18.0
+offset_top = 32.0
+offset_right = 57.0
+offset_bottom = 50.0
+mouse_filter = 2
+theme_override_colors/font_outline_color = Color(0.09, 0.06, 0.05, 1)
+theme_override_constants/outline_size = 5
+theme_override_font_sizes/font_size = 15
+horizontal_alignment = 2
+vertical_alignment = 1
+
+[node name="Pesan" type="CenterContainer" parent="."]
+visible = false
+modulate = Color(1, 1, 1, 0)
+layout_mode = 1
+anchors_preset = 10
+anchor_right = 1.0
+offset_left = 24.0
+offset_top = 106.0
+offset_right = -24.0
+grow_horizontal = 2
+mouse_filter = 2
+
+[node name="Panel" type="PanelContainer" parent="Pesan"]
+layout_mode = 2
+mouse_filter = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_pesan")
+
+[node name="Teks" type="Label" parent="Pesan/Panel"]
+layout_mode = 2
+mouse_filter = 2
+theme_override_font_sizes/font_size = 22
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="BebasCooldown" type="Label" parent="."]
+visible = false
+layout_mode = 1
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -250.0
+offset_top = -209.0
+offset_right = -34.0
+offset_bottom = -181.0
+grow_horizontal = 0
+grow_vertical = 0
+mouse_filter = 2
+theme_override_colors/font_color = Color(0.54, 1, 0.92, 1)
+theme_override_constants/outline_size = 5
+theme_override_font_sizes/font_size = 18
+horizontal_alignment = 2
+vertical_alignment = 1

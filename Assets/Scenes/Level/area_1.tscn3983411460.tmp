@@ -1,0 +1,1033 @@
+[gd_scene format=4 uid="uid://cxyqqkhwyy5fa"]
+
+[ext_resource type="Texture2D" uid="uid://b2dxoatb7xmfh" path="res://Assets/Sprite/Background/Area1/Pagi/parallax/01-Langit.png" id="1_ft05j"]
+[ext_resource type="Texture2D" uid="uid://lhg274lgw4gj" path="res://Assets/Sprite/Background/Area1/Pagi/parallax/02-Horizon-dan-laut.png" id="2_ls6kb"]
+[ext_resource type="Texture2D" uid="uid://dkaw1rqbtqd5a" path="res://Assets/Sprite/Background/Area1/Pagi/parallax/03-Mesin-dan-pabrik.png" id="3_ft05j"]
+[ext_resource type="Texture2D" uid="uid://dhfjmhv6r3g23" path="res://Assets/Sprite/Background/Area1/Pagi/parallax/04-Dermaga-dan-ombak.png" id="4_onvof"]
+[ext_resource type="Texture2D" uid="uid://die7o71br4or4" path="res://Assets/Sprite/Objek/Penanda/start.png" id="5_tnov3"]
+[ext_resource type="PackedScene" uid="uid://cgediatxvsmql" path="res://Assets/Scenes/player.tscn" id="6_iamw5"]
+[ext_resource type="PackedScene" uid="uid://b1584shosa2ri" path="res://Assets/Scenes/Musuh/kepiting.tscn" id="7_0aio0"]
+
+[sub_resource type="TileMapPattern" id="TileMapPattern_j7g2y"]
+resource_name = "Riveted Iron Isles - Panel 3x3"
+tile_data = PackedInt32Array(0, 0, 0, 1, 65536, 0, 2, 131072, 0, 65536, 0, 1, 65537, 65536, 1, 65538, 131072, 1, 131072, 0, 2, 131073, 65536, 2, 131074, 131072, 2)
+
+[sub_resource type="TileMapPattern" id="TileMapPattern_krqmf"]
+resource_name = "Riveted Iron Isles - Bingkai dalam"
+tile_data = PackedInt32Array(0, 393216, 0, 1, 458752, 0, 65536, 393216, 1, 65537, 458752, 1)
+
+[sub_resource type="TileMapPattern" id="TileMapPattern_lds8l"]
+resource_name = "Riveted Iron Isles - Dinding panjang"
+tile_data = PackedInt32Array(0, 196608, 6, 1, 262144, 6, 2, 327680, 6, 3, 393216, 6, 65536, 196608, 7, 65537, 262144, 7, 65538, 327680, 7, 65539, 393216, 7)
+
+[sub_resource type="TileMapPattern" id="TileMapPattern_tbhl1"]
+resource_name = "Riveted Iron Isles - Pilar panjang"
+tile_data = PackedInt32Array(0, 720896, 4, 65536, 720896, 5)
+
+[sub_resource type="TileMapPattern" id="TileMapPattern_6aa1t"]
+resource_name = "Riveted Iron Isles - Dinding L"
+tile_data = PackedInt32Array(0, 458752, 6, 1, 524288, 6, 65536, 458752, 7, 65537, 524288, 7, 65538, 589824, 7)
+
+[sub_resource type="TileMapPattern" id="TileMapPattern_sctt4"]
+resource_name = "Boiler Hull Blocks - Panel 3x3"
+tile_data = PackedInt32Array(0, 1, 0, 1, 65537, 0, 2, 131073, 0, 65536, 1, 1, 65537, 65537, 1, 65538, 131073, 1, 131072, 1, 2, 131073, 65537, 2, 131074, 131073, 2)
+
+[sub_resource type="TileMapPattern" id="TileMapPattern_hjqkc"]
+resource_name = "Boiler - Panel berlumut"
+tile_data = PackedInt32Array(0, 1, 3, 1, 65537, 3, 2, 131073, 3, 65536, 1, 4, 65537, 65537, 4, 65538, 131073, 4)
+
+[sub_resource type="TileMapPattern" id="TileMapPattern_mrlh5"]
+resource_name = "Boiler Hull Blocks - Bingkai dalam"
+tile_data = PackedInt32Array(0, 393217, 0, 1, 458753, 0, 65536, 393217, 1, 65537, 458753, 1)
+
+[sub_resource type="TileMapPattern" id="TileMapPattern_q62xj"]
+resource_name = "Boiler Hull Blocks - Kolom lebar"
+tile_data = PackedInt32Array(0, 1, 5, 65536, 1, 6)
+
+[sub_resource type="TileMapPattern" id="TileMapPattern_bvqvn"]
+resource_name = "Boiler Hull Blocks - Kolom sempit"
+tile_data = PackedInt32Array(0, 65537, 5, 65536, 65537, 6)
+
+[sub_resource type="TileMapPattern" id="TileMapPattern_t0qxm"]
+resource_name = "Boiler Hull Blocks - Kolom polos"
+tile_data = PackedInt32Array(0, 131073, 5, 65536, 131073, 6)
+
+[sub_resource type="TileMapPattern" id="TileMapPattern_7hkif"]
+resource_name = "Boiler Hull Blocks - Ketel ganda"
+tile_data = PackedInt32Array(0, 196609, 5, 1, 262145, 5, 2, 327681, 5, 3, 393217, 5, 65536, 196609, 6, 65537, 262145, 6, 65538, 327681, 6, 65539, 393217, 6, 131072, 196609, 7, 131073, 262145, 7, 131074, 327681, 7, 131075, 393217, 7)
+
+[sub_resource type="TileMapPattern" id="TileMapPattern_lp31p"]
+resource_name = "Riveted Iron Isles - Bibir ganda"
+tile_data = PackedInt32Array(0, 65536, 3, 1, 131072, 3)
+
+[sub_resource type="TileMapPattern" id="TileMapPattern_3kvbq"]
+resource_name = "Boiler Hull Blocks - Bingkai rebah"
+tile_data = PackedInt32Array(0, 458753, 5, 1, 524289, 5)
+
+[sub_resource type="TileMapPattern" id="TileMapPattern_tlwh2"]
+resource_name = "Boiler Hull Blocks - Bingkai tegak"
+tile_data = PackedInt32Array(0, 589825, 5, 65536, 589825, 6)
+
+[sub_resource type="TileMapPattern" id="TileMapPattern_2ut45"]
+resource_name = "Boiler Hull Blocks - Cerobong tipis"
+tile_data = PackedInt32Array(0, 720897, 5, 65536, 720897, 6, 131072, 720897, 7)
+
+[sub_resource type="TileMapPattern" id="TileMapPattern_ddahx"]
+resource_name = "Boiler Hull Blocks - Cerobong tebal"
+tile_data = PackedInt32Array(0, 458753, 6, 65536, 458753, 7, 131072, 458753, 8)
+
+[sub_resource type="TileMapPattern" id="TileMapPattern_isrwb"]
+resource_name = "Boiler Hull Blocks - Modul mesin"
+tile_data = PackedInt32Array(0, 1, 7, 1, 65537, 7, 2, 131073, 7)
+
+[sub_resource type="TileMapPattern" id="TileMapPattern_eag78"]
+resource_name = "Boiler Hull Blocks - Pelat baja"
+tile_data = PackedInt32Array(0, 1, 8, 1, 65537, 8, 2, 131073, 8, 3, 196609, 8, 65536, 1, 9, 65537, 65537, 9, 65538, 131073, 9, 65539, 196609, 9)
+
+[sub_resource type="TileMapPattern" id="TileMapPattern_i7n2g"]
+resource_name = "Boiler Hull Blocks - Pelat siku"
+tile_data = PackedInt32Array(0, 524289, 7, 1, 589825, 7, 65536, 524289, 8, 65537, 589825, 8, 65538, 655361, 8)
+
+[sub_resource type="TileMapPattern" id="TileMapPattern_ijwh8"]
+resource_name = "Boiler Hull Blocks - Ruang ketel"
+tile_data = PackedInt32Array(0, 262145, 8, 1, 327681, 8, 2, 393217, 8, 65536, 262145, 9, 65537, 327681, 9, 65538, 393217, 9)
+
+[sub_resource type="TileMapPattern" id="TileMapPattern_4vuhg"]
+resource_name = "Boiler Hull Blocks - Rangka jendela"
+tile_data = PackedInt32Array(0, 458753, 9, 1, 524289, 9, 2, 589825, 9, 65536, 458753, 10, 65537, 524289, 10, 65538, 589825, 10)
+
+[sub_resource type="TileMapPattern" id="TileMapPattern_x6b0w"]
+resource_name = "Boiler Hull Blocks - Pelat berlumut"
+tile_data = PackedInt32Array(0, 1, 10, 1, 65537, 10, 2, 131073, 10, 65536, 1, 11, 65537, 65537, 11, 65538, 131073, 11)
+
+[sub_resource type="TileMapPattern" id="TileMapPattern_br32e"]
+resource_name = "Riveted Iron Isles - Bibir dengan kait"
+tile_data = PackedInt32Array(0, 196608, 3, 1, 262144, 3, 2, 327680, 3)
+
+[sub_resource type="TileMapPattern" id="TileMapPattern_m0xwb"]
+resource_name = "Boiler Hull Blocks - Pipa tegak"
+tile_data = PackedInt32Array(0, 720897, 8, 65536, 720897, 9)
+
+[sub_resource type="TileMapPattern" id="TileMapPattern_bfel0"]
+resource_name = "Boiler Hull Blocks - Pipa 3.0-10.0"
+tile_data = PackedInt32Array(0, 196609, 10, 1, 262145, 10)
+
+[sub_resource type="TileMapPattern" id="TileMapPattern_e5n6l"]
+resource_name = "Boiler Hull Blocks - Pipa 10.0-10.0"
+tile_data = PackedInt32Array(0, 655361, 10, 1, 720897, 10)
+
+[sub_resource type="TileMapPattern" id="TileMapPattern_x0ane"]
+resource_name = "Floating Pontoon Walkway - Panel 3x3"
+tile_data = PackedInt32Array(0, 2, 0, 1, 65538, 0, 2, 131074, 0, 65536, 2, 1, 65537, 65538, 1, 65538, 131074, 1, 131072, 2, 2, 131073, 65538, 2, 131074, 131074, 2)
+
+[sub_resource type="TileMapPattern" id="TileMapPattern_pho8m"]
+resource_name = "Floating Pontoon Walkway - Bingkai dalam"
+tile_data = PackedInt32Array(0, 393218, 0, 1, 458754, 0, 65536, 393218, 1, 65537, 458754, 1)
+
+[sub_resource type="TileMapPattern" id="TileMapPattern_6se72"]
+resource_name = "Floating Pontoon Walkway - Balok tengah"
+tile_data = PackedInt32Array(0, 655362, 2, 1, 720898, 2)
+
+[sub_resource type="TileMapPattern" id="TileMapPattern_5gw1n"]
+resource_name = "Floating Pontoon Walkway - Pelampung utuh"
+tile_data = PackedInt32Array(0, 2, 4, 1, 65538, 4, 2, 131074, 4)
+
+[sub_resource type="TileMapPattern" id="TileMapPattern_tsd4x"]
+resource_name = "Floating Pontoon Walkway - Pelampung bocor"
+tile_data = PackedInt32Array(0, 196610, 4, 1, 262146, 4, 2, 327682, 4)
+
+[sub_resource type="TileMapPattern" id="TileMapPattern_jocta"]
+resource_name = "Floating Pontoon Walkway - Pelampung modul"
+tile_data = PackedInt32Array(0, 393218, 4, 1, 458754, 4)
+
+[sub_resource type="TileMapPattern" id="TileMapPattern_nu43n"]
+resource_name = "Floating Pontoon Walkway - Titian retak"
+tile_data = PackedInt32Array(0, 524290, 4, 1, 589826, 4, 2, 655362, 4)
+
+[sub_resource type="TileMapPattern" id="TileMapPattern_6vuby"]
+resource_name = "Riveted Iron Isles - Bibir panjang"
+tile_data = PackedInt32Array(0, 393216, 3, 1, 458752, 3, 2, 524288, 3, 3, 589824, 3)
+
+[sub_resource type="TileMapPattern" id="TileMapPattern_ntaj3"]
+resource_name = "Floating Pontoon Walkway - Titian patah"
+tile_data = PackedInt32Array(0, 2, 5, 1, 65538, 5, 2, 131074, 5)
+
+[sub_resource type="TileMapPattern" id="TileMapPattern_yevj8"]
+resource_name = "Floating Pontoon Walkway - Titian pagar rusak"
+tile_data = PackedInt32Array(0, 196610, 5, 1, 262146, 5, 2, 327682, 5)
+
+[sub_resource type="TileMapPattern" id="TileMapPattern_ved2i"]
+resource_name = "Floating Pontoon Walkway - Dermaga tanpa pagar"
+tile_data = PackedInt32Array(0, 393218, 5, 1, 458754, 5, 2, 524290, 5, 3, 589826, 5, 4, 655362, 5, 5, 720898, 5)
+
+[sub_resource type="TileMapPattern" id="TileMapPattern_hmg5c"]
+resource_name = "Floating Pontoon Walkway - Dermaga berpagar"
+tile_data = PackedInt32Array(0, 2, 6, 1, 65538, 6, 2, 131074, 6, 3, 196610, 6, 4, 262146, 6)
+
+[sub_resource type="TileMapPattern" id="TileMapPattern_b41i8"]
+resource_name = "Floating Pontoon Walkway - Dinding dermaga"
+tile_data = PackedInt32Array(0, 327682, 6, 1, 393218, 6, 2, 458754, 6)
+
+[sub_resource type="TileMapPattern" id="TileMapPattern_5vxhd"]
+resource_name = "Floating Pontoon Walkway - Pontoon berantai"
+tile_data = PackedInt32Array(0, 2, 7, 1, 65538, 7, 2, 131074, 7, 3, 196610, 7, 4, 262146, 7)
+
+[sub_resource type="TileMapPattern" id="TileMapPattern_83bx3"]
+resource_name = "Floating Pontoon Walkway - Dermaga bocor"
+tile_data = PackedInt32Array(0, 524290, 6, 1, 589826, 6, 2, 655362, 6)
+
+[sub_resource type="TileMapPattern" id="TileMapPattern_1nw3s"]
+resource_name = "Truss - Bingkai dalam"
+tile_data = PackedInt32Array(0, 262147, 0, 1, 327683, 0, 65536, 262147, 1, 65537, 327683, 1)
+
+[sub_resource type="TileMapPattern" id="TileMapPattern_eki4q"]
+resource_name = "Truss Girder Scaffold - Kolom rangka 1"
+tile_data = PackedInt32Array(0, 524291, 0, 65536, 524291, 1)
+
+[sub_resource type="TileMapPattern" id="TileMapPattern_k2fjw"]
+resource_name = "Truss Girder Scaffold - Kolom rangka 2"
+tile_data = PackedInt32Array(0, 589827, 0, 65536, 589827, 1)
+
+[sub_resource type="TileMapPattern" id="TileMapPattern_40rtq"]
+resource_name = "Riveted Iron Isles - Platform ventilasi"
+tile_data = PackedInt32Array(0, 0, 4, 1, 65536, 4, 2, 131072, 4, 3, 196608, 4, 65536, 0, 5, 65537, 65536, 5, 65538, 131072, 5)
+
+[sub_resource type="TileMapPattern" id="TileMapPattern_5gp72"]
+resource_name = "Truss Girder Scaffold - Pagar baja"
+tile_data = PackedInt32Array(0, 3, 4, 1, 65539, 4, 2, 131075, 4)
+
+[sub_resource type="TileMapPattern" id="TileMapPattern_4sdgp"]
+resource_name = "Truss Girder Scaffold - Pagar jaring"
+tile_data = PackedInt32Array(0, 262147, 4, 1, 327683, 4, 2, 393219, 4)
+
+[sub_resource type="TileMapPattern" id="TileMapPattern_lft36"]
+resource_name = "Truss Girder Scaffold - Menara rangka"
+tile_data = PackedInt32Array(0, 458755, 4, 65536, 458755, 5, 131072, 458755, 6)
+
+[sub_resource type="TileMapPattern" id="TileMapPattern_hswwa"]
+resource_name = "Truss Girder Scaffold - Derek horizontal"
+tile_data = PackedInt32Array(0, 3, 5, 1, 65539, 5, 2, 131075, 5, 3, 196611, 5, 4, 262147, 5, 5, 327683, 5, 65536, 3, 6, 65537, 65539, 6, 65541, 327683, 6)
+
+[sub_resource type="TileMapPattern" id="TileMapPattern_q8sii"]
+resource_name = "Truss Girder Scaffold - Gawang berplatform"
+tile_data = PackedInt32Array(0, 524291, 4, 1, 589827, 4, 2, 655363, 4, 3, 720899, 4, 65536, 524291, 5, 65537, 589827, 5, 65538, 655363, 5, 65539, 720899, 5)
+
+[sub_resource type="TileMapPattern" id="TileMapPattern_glx3e"]
+resource_name = "Truss Girder Scaffold - Menara dengan tangga"
+tile_data = PackedInt32Array(0, 524291, 6, 1, 589827, 6, 65536, 524291, 7, 65537, 589827, 7, 131072, 524291, 8, 131073, 589827, 8)
+
+[sub_resource type="TileMapPattern" id="TileMapPattern_gh1ex"]
+resource_name = "Truss Girder Scaffold - Menara balkon"
+tile_data = PackedInt32Array(0, 655363, 6, 1, 720899, 6, 65536, 655363, 7, 65537, 720899, 7, 131072, 655363, 8)
+
+[sub_resource type="TileMapPattern" id="TileMapPattern_xa2f3"]
+resource_name = "Truss Girder Scaffold - Platform T"
+tile_data = PackedInt32Array(0, 3, 7, 1, 65539, 7, 2, 131075, 7, 65537, 65539, 8)
+
+[sub_resource type="TileMapPattern" id="TileMapPattern_3nc77"]
+resource_name = "Truss Girder Scaffold - Derek lampu"
+tile_data = PackedInt32Array(0, 196611, 7, 1, 262147, 7, 2, 327683, 7, 65536, 196611, 8, 65537, 262147, 8, 65538, 327683, 8, 131072, 196611, 9, 131073, 262147, 9, 131074, 327683, 9)
+
+[sub_resource type="TileMapPattern" id="TileMapPattern_ypech"]
+resource_name = "Truss Girder Scaffold - Tali gantung"
+tile_data = PackedInt32Array(0, 393219, 5, 65536, 393219, 6)
+
+[sub_resource type="TileMapPattern" id="TileMapPattern_wifp7"]
+resource_name = "Riveted Iron Isles - Platform dua lampu"
+tile_data = PackedInt32Array(0, 262144, 4, 2, 393216, 4, 65536, 262144, 5, 65537, 327680, 5, 65538, 393216, 5)
+
+[sub_resource type="TileMapPattern" id="TileMapPattern_mmynd"]
+resource_name = "Truss Girder Scaffold - Kait derek"
+tile_data = PackedInt32Array(0, 393219, 7, 65536, 393219, 8)
+
+[sub_resource type="TileMapPattern" id="TileMapPattern_n8dl1"]
+resource_name = "Riveted Iron Isles - Bingkai lampu"
+tile_data = PackedInt32Array(0, 458752, 4, 1, 524288, 4, 65536, 458752, 5, 65537, 524288, 5)
+
+[sub_resource type="TileMapPattern" id="TileMapPattern_tleq3"]
+resource_name = "Riveted Iron Isles - Sudut lampu"
+tile_data = PackedInt32Array(0, 589824, 4, 65536, 589824, 5, 65537, 655360, 5)
+
+[sub_resource type="TileMapPattern" id="TileMapPattern_w8tm6"]
+resource_name = "Riveted Iron Isles - Penyangga T"
+tile_data = PackedInt32Array(0, 0, 6, 1, 65536, 6, 2, 131072, 6)
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_q2wmo"]
+load_path = "res://.godot/imported/riveted-iron-isles-128.png-3089cb63e23033adeab59e1505024380.ctex"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_ujx23"]
+resource_name = "Riveted Iron Isles"
+texture = SubResource("CompressedTexture2D_q2wmo")
+texture_region_size = Vector2i(128, 128)
+0:0/0 = 0
+0:0/0/terrain_set = 0
+0:0/0/terrain = 0
+0:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-64, -64, 64, -64, 64, 64, -64, 64)
+0:0/0/terrains_peering_bit/right_side = 0
+0:0/0/terrains_peering_bit/bottom_right_corner = 0
+0:0/0/terrains_peering_bit/bottom_side = 0
+1:0/0 = 0
+1:0/0/terrain_set = 0
+1:0/0/terrain = 0
+1:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-64, -64, 64, -64, 64, 64, -64, 64)
+1:0/0/terrains_peering_bit/right_side = 0
+1:0/0/terrains_peering_bit/bottom_right_corner = 0
+1:0/0/terrains_peering_bit/bottom_side = 0
+1:0/0/terrains_peering_bit/bottom_left_corner = 0
+1:0/0/terrains_peering_bit/left_side = 0
+2:0/0 = 0
+2:0/0/terrain_set = 0
+2:0/0/terrain = 0
+2:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-64, -64, 64, -64, 64, 64, -64, 64)
+2:0/0/terrains_peering_bit/bottom_side = 0
+2:0/0/terrains_peering_bit/bottom_left_corner = 0
+2:0/0/terrains_peering_bit/left_side = 0
+0:1/0 = 0
+0:1/0/terrain_set = 0
+0:1/0/terrain = 0
+0:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-64, -64, 64, -64, 64, 64, -64, 64)
+0:1/0/terrains_peering_bit/right_side = 0
+0:1/0/terrains_peering_bit/bottom_right_corner = 0
+0:1/0/terrains_peering_bit/bottom_side = 0
+0:1/0/terrains_peering_bit/top_side = 0
+0:1/0/terrains_peering_bit/top_right_corner = 0
+1:1/0 = 0
+1:1/0/terrain_set = 0
+1:1/0/terrain = 0
+1:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-64, -64, 64, -64, 64, 64, -64, 64)
+1:1/0/terrains_peering_bit/right_side = 0
+1:1/0/terrains_peering_bit/bottom_right_corner = 0
+1:1/0/terrains_peering_bit/bottom_side = 0
+1:1/0/terrains_peering_bit/bottom_left_corner = 0
+1:1/0/terrains_peering_bit/left_side = 0
+1:1/0/terrains_peering_bit/top_left_corner = 0
+1:1/0/terrains_peering_bit/top_side = 0
+1:1/0/terrains_peering_bit/top_right_corner = 0
+2:1/0 = 0
+2:1/0/terrain_set = 0
+2:1/0/terrain = 0
+2:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-64, -64, 64, -64, 64, 64, -64, 64)
+2:1/0/terrains_peering_bit/bottom_side = 0
+2:1/0/terrains_peering_bit/bottom_left_corner = 0
+2:1/0/terrains_peering_bit/left_side = 0
+2:1/0/terrains_peering_bit/top_left_corner = 0
+2:1/0/terrains_peering_bit/top_side = 0
+0:2/0 = 0
+0:2/0/terrain_set = 0
+0:2/0/terrain = 0
+0:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-64, -64, 64, -64, 64, 64, -64, 64)
+0:2/0/terrains_peering_bit/right_side = 0
+0:2/0/terrains_peering_bit/top_side = 0
+0:2/0/terrains_peering_bit/top_right_corner = 0
+1:2/0 = 0
+1:2/0/terrain_set = 0
+1:2/0/terrain = 0
+1:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-64, -64, 64, -64, 64, 64, -64, 64)
+1:2/0/terrains_peering_bit/right_side = 0
+1:2/0/terrains_peering_bit/left_side = 0
+1:2/0/terrains_peering_bit/top_left_corner = 0
+1:2/0/terrains_peering_bit/top_side = 0
+1:2/0/terrains_peering_bit/top_right_corner = 0
+2:2/0 = 0
+2:2/0/terrain_set = 0
+2:2/0/terrain = 0
+2:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-64, -64, 64, -64, 64, 64, -64, 64)
+2:2/0/terrains_peering_bit/left_side = 0
+2:2/0/terrains_peering_bit/top_left_corner = 0
+2:2/0/terrains_peering_bit/top_side = 0
+3:0/0 = 0
+3:0/0/terrain_set = 0
+4:0/0 = 0
+4:0/0/terrain_set = 0
+5:0/0 = 0
+5:0/0/terrain_set = 0
+6:0/0 = 0
+6:0/0/terrain_set = 0
+6:0/0/terrain = 1
+6:0/0/terrains_peering_bit/right_side = 1
+6:0/0/terrains_peering_bit/bottom_side = 1
+7:0/0 = 0
+7:0/0/terrain_set = 0
+7:0/0/terrain = 1
+7:0/0/terrains_peering_bit/bottom_side = 1
+7:0/0/terrains_peering_bit/left_side = 1
+6:1/0 = 0
+6:1/0/terrain_set = 0
+6:1/0/terrain = 1
+6:1/0/terrains_peering_bit/right_side = 1
+6:1/0/terrains_peering_bit/top_side = 1
+7:1/0 = 0
+7:1/0/terrain_set = 0
+7:1/0/terrain = 1
+7:1/0/terrains_peering_bit/left_side = 1
+7:1/0/terrains_peering_bit/top_side = 1
+8:0/0 = 0
+9:0/0 = 0
+10:0/0 = 0
+11:0/0 = 0
+8:1/0 = 0
+9:1/0 = 0
+10:1/0 = 0
+8:2/0 = 0
+9:2/0 = 0
+10:2/0 = 0
+3:1/0 = 0
+0:3/0 = 0
+1:3/0 = 0
+2:3/0 = 0
+3:3/0 = 0
+4:3/0 = 0
+5:3/0 = 0
+6:3/0 = 0
+7:3/0 = 0
+8:3/0 = 0
+9:3/0 = 0
+0:4/0 = 0
+0:4/0/physics_layer_0/polygon_0/points = PackedVector2Array(-64, -59.010414, 64, -58.75678, 64, 20.165283, -64, 19.504131)
+1:4/0 = 0
+1:4/0/physics_layer_0/polygon_0/points = PackedVector2Array(-64, -59.010414, 64, -58.75678, 64, 20.165283, -64, 19.504131)
+2:4/0 = 0
+2:4/0/physics_layer_0/polygon_0/points = PackedVector2Array(-64, -59.010414, 64, -58.75678, 64, 20.165283, -64, 19.504131)
+3:4/0 = 0
+3:4/0/physics_layer_0/polygon_0/points = PackedVector2Array(-64, -59.010414, 64, -58.75678, 64, 20.165283, -64, 19.504131)
+0:5/0 = 0
+1:5/0 = 0
+2:5/0 = 0
+4:4/0 = 0
+6:4/0 = 0
+4:5/0 = 0
+5:5/0 = 0
+6:5/0 = 0
+7:4/0 = 0
+8:4/0 = 0
+7:5/0 = 0
+8:5/0 = 0
+9:4/0 = 0
+9:5/0 = 0
+10:5/0 = 0
+0:6/0 = 0
+1:6/0 = 0
+2:6/0 = 0
+3:6/0 = 0
+4:6/0 = 0
+5:6/0 = 0
+6:6/0 = 0
+3:7/0 = 0
+4:7/0 = 0
+5:7/0 = 0
+6:7/0 = 0
+11:4/0 = 0
+11:4/0/terrain_set = 0
+11:5/0 = 0
+11:5/0/terrain_set = 0
+7:6/0 = 0
+7:6/0/terrain_set = 0
+7:6/0/terrain = 2
+7:6/0/terrains_peering_bit/right_side = 2
+7:6/0/terrains_peering_bit/bottom_right_corner = 2
+7:6/0/terrains_peering_bit/bottom_side = 2
+7:6/0/terrains_peering_bit/bottom_left_corner = 2
+7:6/0/terrains_peering_bit/left_side = 2
+8:6/0 = 0
+8:6/0/terrain_set = 0
+8:6/0/terrains_peering_bit/bottom_left_corner = 2
+8:6/0/terrains_peering_bit/left_side = 2
+7:7/0 = 0
+7:7/0/terrain_set = 0
+7:7/0/terrain = 2
+7:7/0/terrains_peering_bit/right_side = 2
+7:7/0/terrains_peering_bit/left_side = 2
+7:7/0/terrains_peering_bit/top_left_corner = 2
+8:7/0 = 0
+8:7/0/terrain_set = 0
+8:7/0/terrain = 2
+8:7/0/terrains_peering_bit/right_side = 2
+8:7/0/terrains_peering_bit/left_side = 2
+9:7/0 = 0
+9:7/0/terrain_set = 0
+9:7/0/terrain = 2
+9:7/0/terrains_peering_bit/left_side = 2
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_yahhk"]
+load_path = "res://.godot/imported/boiler-hull-blocks-128.png-0f023b2c8418f3546e8e755523cd14df.ctex"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_rm0s2"]
+resource_name = "Boiler Hull Blocks"
+texture = SubResource("CompressedTexture2D_yahhk")
+texture_region_size = Vector2i(128, 128)
+0:0/0 = 0
+1:0/0 = 0
+2:0/0 = 0
+0:1/0 = 0
+1:1/0 = 0
+2:1/0 = 0
+0:2/0 = 0
+1:2/0 = 0
+2:2/0 = 0
+0:3/0 = 0
+1:3/0 = 0
+2:3/0 = 0
+0:4/0 = 0
+1:4/0 = 0
+2:4/0 = 0
+3:0/0 = 0
+4:0/0 = 0
+5:0/0 = 0
+6:0/0 = 0
+7:0/0 = 0
+6:1/0 = 0
+7:1/0 = 0
+8:0/0 = 0
+8:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-64, -59.010414, 64, -58.75678, 64, -52.27966, -64, -51.971222)
+8:0/0/physics_layer_0/polygon_0/one_way = true
+8:0/0/physics_layer_0/polygon_0/one_way_margin = 4.0
+9:0/0 = 0
+9:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-64, -59.010414, 64, -58.75678, 64, -52.27966, -64, -51.971222)
+9:0/0/physics_layer_0/polygon_0/one_way = true
+9:0/0/physics_layer_0/polygon_0/one_way_margin = 4.0
+10:0/0 = 0
+10:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-64, -59.010414, 64, -58.75678, 64, -52.27966, -64, -51.971222)
+10:0/0/physics_layer_0/polygon_0/one_way = true
+10:0/0/physics_layer_0/polygon_0/one_way_margin = 4.0
+11:0/0 = 0
+11:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-64, -59.010414, 64, -58.75678, 64, -52.27966, -64, -51.971222)
+11:0/0/physics_layer_0/polygon_0/one_way = true
+11:0/0/physics_layer_0/polygon_0/one_way_margin = 4.0
+3:1/0 = 0
+4:1/0 = 0
+8:1/0 = 0
+9:1/0 = 0
+3:2/0 = 0
+4:2/0 = 0
+5:2/0 = 0
+6:2/0 = 0
+3:3/0 = 0
+4:3/0 = 0
+5:3/0 = 0
+6:3/0 = 0
+7:3/0 = 0
+8:3/0 = 0
+9:3/0 = 0
+3:4/0 = 0
+4:4/0 = 0
+5:4/0 = 0
+6:4/0 = 0
+7:2/0 = 0
+8:2/0 = 0
+9:2/0 = 0
+10:2/0 = 0
+11:2/0 = 0
+7:4/0 = 0
+8:4/0 = 0
+9:4/0 = 0
+10:4/0 = 0
+0:5/0 = 0
+0:6/0 = 0
+1:5/0 = 0
+1:6/0 = 0
+2:5/0 = 0
+2:6/0 = 0
+3:5/0 = 0
+4:5/0 = 0
+5:5/0 = 0
+6:5/0 = 0
+3:6/0 = 0
+4:6/0 = 0
+5:6/0 = 0
+6:6/0 = 0
+3:7/0 = 0
+4:7/0 = 0
+5:7/0 = 0
+6:7/0 = 0
+7:5/0 = 0
+8:5/0 = 0
+9:5/0 = 0
+9:6/0 = 0
+10:5/0 = 0
+11:5/0 = 0
+11:6/0 = 0
+11:7/0 = 0
+7:6/0 = 0
+7:7/0 = 0
+7:8/0 = 0
+0:7/0 = 0
+1:7/0 = 0
+2:7/0 = 0
+0:8/0 = 0
+1:8/0 = 0
+2:8/0 = 0
+3:8/0 = 0
+0:9/0 = 0
+1:9/0 = 0
+2:9/0 = 0
+3:9/0 = 0
+8:7/0 = 0
+9:7/0 = 0
+8:8/0 = 0
+9:8/0 = 0
+10:8/0 = 0
+4:8/0 = 0
+5:8/0 = 0
+6:8/0 = 0
+4:9/0 = 0
+5:9/0 = 0
+6:9/0 = 0
+7:9/0 = 0
+8:9/0 = 0
+9:9/0 = 0
+7:10/0 = 0
+8:10/0 = 0
+9:10/0 = 0
+0:10/0 = 0
+1:10/0 = 0
+2:10/0 = 0
+0:11/0 = 0
+1:11/0 = 0
+2:11/0 = 0
+11:8/0 = 0
+11:9/0 = 0
+8:6/0 = 0
+3:10/0 = 0
+4:10/0 = 0
+10:6/0 = 0
+10:9/0 = 0
+5:10/0 = 0
+10:10/0 = 0
+11:10/0 = 0
+6:10/0 = 0
+3:11/0 = 0
+4:11/0 = 0
+5:11/0 = 0
+6:11/0 = 0
+7:11/0 = 0
+8:11/0 = 0
+9:11/0 = 0
+10:11/0 = 0
+11:11/0 = 0
+0:12/0 = 0
+1:12/0 = 0
+2:12/0 = 0
+3:12/0 = 0
+4:12/0 = 0
+5:12/0 = 0
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_8oxhi"]
+load_path = "res://.godot/imported/floating-pontoon-walkway-128.png-c4d94be903ee0afc2e8b5d42c3ddd6f3.ctex"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_gochl"]
+resource_name = "Floating Pontoon Walkway"
+texture = SubResource("CompressedTexture2D_8oxhi")
+texture_region_size = Vector2i(128, 128)
+0:0/0 = 0
+1:0/0 = 0
+2:0/0 = 0
+0:1/0 = 0
+1:1/0 = 0
+2:1/0 = 0
+0:2/0 = 0
+1:2/0 = 0
+2:2/0 = 0
+3:0/0 = 0
+4:0/0 = 0
+5:0/0 = 0
+6:0/0 = 0
+7:0/0 = 0
+6:1/0 = 0
+7:1/0 = 0
+8:0/0 = 0
+3:2/0 = 0
+3:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-64, 8.129616, 64, 7.9857254, 64, 38.4001, -64, 39.01697)
+3:2/0/physics_layer_0/polygon_0/one_way = true
+3:2/0/physics_layer_0/polygon_0/one_way_margin = 8.0
+3:3/0 = 0
+3:3/0/physics_layer_0/polygon_0/points = PackedVector2Array(-64, 6.800003, 64, 6.800003, 64, 64, -64, 64)
+4:2/0 = 0
+4:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-64, 8.129616, 64, 7.9857254, 64, 38.4001, -64, 39.01697)
+4:2/0/physics_layer_0/polygon_0/one_way = true
+4:2/0/physics_layer_0/polygon_0/one_way_margin = 8.0
+4:3/0 = 0
+4:3/0/physics_layer_0/polygon_0/points = PackedVector2Array(-64, 6.800003, 64, 6.800003, 64, 64, -64, 64)
+5:2/0 = 0
+5:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-64, 8.129616, 64, 7.9857254, 64, 38.4001, -64, 39.01697)
+5:2/0/physics_layer_0/polygon_0/one_way = true
+5:2/0/physics_layer_0/polygon_0/one_way_margin = 8.0
+5:3/0 = 0
+5:3/0/physics_layer_0/polygon_0/points = PackedVector2Array(-64, 6.800003, 64, 6.800003, 64, 64, -64, 64)
+6:2/0 = 0
+6:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-64, 8.129616, 64, 7.9857254, 64, 38.4001, -64, 39.01697)
+6:2/0/physics_layer_0/polygon_0/one_way = true
+6:2/0/physics_layer_0/polygon_0/one_way_margin = 8.0
+6:3/0 = 0
+6:3/0/physics_layer_0/polygon_0/points = PackedVector2Array(-64, 6.800003, 64, 6.800003, 64, 64, -64, 64)
+7:2/0 = 0
+7:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-64, 8.129616, 64, 7.9857254, 64, 38.4001, -64, 39.01697)
+7:2/0/physics_layer_0/polygon_0/one_way = true
+7:2/0/physics_layer_0/polygon_0/one_way_margin = 8.0
+7:3/0 = 0
+7:3/0/physics_layer_0/polygon_0/points = PackedVector2Array(-64, 6.800003, 64, 6.800003, 64, 64, -64, 64)
+8:2/0 = 0
+8:3/0 = 0
+8:3/0/physics_layer_0/polygon_0/points = PackedVector2Array(-64, 6.800003, 64, 6.800003, 64, 64, -64, 64)
+0:3/0 = 0
+1:3/0 = 0
+2:3/0 = 0
+9:2/0 = 0
+10:2/0 = 0
+11:2/0 = 0
+9:3/0 = 0
+9:3/0/physics_layer_0/polygon_0/points = PackedVector2Array(-64, 6.800003, 64, 6.800003, 64, 64, -64, 64)
+0:4/0 = 0
+1:4/0 = 0
+2:4/0 = 0
+3:4/0 = 0
+4:4/0 = 0
+5:4/0 = 0
+6:4/0 = 0
+7:4/0 = 0
+8:4/0 = 0
+9:4/0 = 0
+10:4/0 = 0
+0:5/0 = 0
+1:5/0 = 0
+2:5/0 = 0
+3:5/0 = 0
+4:5/0 = 0
+5:5/0 = 0
+6:5/0 = 0
+7:5/0 = 0
+8:5/0 = 0
+9:5/0 = 0
+10:5/0 = 0
+11:5/0 = 0
+0:6/0 = 0
+1:6/0 = 0
+2:6/0 = 0
+3:6/0 = 0
+4:6/0 = 0
+5:6/0 = 0
+6:6/0 = 0
+7:6/0 = 0
+0:7/0 = 0
+1:7/0 = 0
+2:7/0 = 0
+3:7/0 = 0
+4:7/0 = 0
+8:6/0 = 0
+9:6/0 = 0
+10:6/0 = 0
+11:4/0 = 0
+11:6/0 = 0
+5:7/0 = 0
+6:7/0 = 0
+7:7/0 = 0
+8:7/0 = 0
+9:7/0 = 0
+10:7/0 = 0
+11:7/0 = 0
+0:8/0 = 0
+1:8/0 = 0
+2:8/0 = 0
+3:8/0 = 0
+4:8/0 = 0
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_rjmq2"]
+load_path = "res://.godot/imported/truss-girder-scaffold-128.png-17482a7790adebb456c5ed85ea05318c.ctex"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_lslj0"]
+resource_name = "Truss Girder Scaffold"
+texture = SubResource("CompressedTexture2D_rjmq2")
+texture_region_size = Vector2i(128, 128)
+0:0/0 = 0
+1:0/0 = 0
+2:0/0 = 0
+3:0/0 = 0
+0:1/0 = 0
+1:1/0 = 0
+2:1/0 = 0
+4:0/0 = 0
+5:0/0 = 0
+4:1/0 = 0
+5:1/0 = 0
+6:0/0 = 0
+6:1/0 = 0
+0:2/0 = 0
+1:2/0 = 0
+2:2/0 = 0
+3:2/0 = 0
+0:3/0 = 0
+1:3/0 = 0
+2:3/0 = 0
+3:3/0 = 0
+4:3/0 = 0
+8:0/0 = 0
+8:1/0 = 0
+9:0/0 = 0
+9:1/0 = 0
+0:4/0 = 0
+0:4/0/physics_layer_0/polygon_0/points = PackedVector2Array(-64, 25.097115, 64, 25.097115, 64, 64, -64, 64)
+1:4/0 = 0
+1:4/0/physics_layer_0/polygon_0/points = PackedVector2Array(-64, 25.097115, 64, 25.097115, 64, 64, -64, 64)
+2:4/0 = 0
+2:4/0/physics_layer_0/polygon_0/points = PackedVector2Array(-64, 25.097115, 64, 25.097115, 64, 64, -64, 64)
+3:4/0 = 0
+3:4/0/physics_layer_0/polygon_0/points = PackedVector2Array(-64, 25.097115, 64, 25.097115, 64, 64, -64, 64)
+4:4/0 = 0
+5:4/0 = 0
+6:4/0 = 0
+7:4/0 = 0
+7:5/0 = 0
+7:6/0 = 0
+0:5/0 = 0
+1:5/0 = 0
+2:5/0 = 0
+3:5/0 = 0
+4:5/0 = 0
+5:5/0 = 0
+0:6/0 = 0
+1:6/0 = 0
+5:6/0 = 0
+8:4/0 = 0
+9:4/0 = 0
+10:4/0 = 0
+11:4/0 = 0
+8:5/0 = 0
+9:5/0 = 0
+10:5/0 = 0
+11:5/0 = 0
+8:6/0 = 0
+9:6/0 = 0
+8:7/0 = 0
+9:7/0 = 0
+8:8/0 = 0
+9:8/0 = 0
+10:6/0 = 0
+11:6/0 = 0
+10:7/0 = 0
+11:7/0 = 0
+10:8/0 = 0
+0:7/0 = 0
+1:7/0 = 0
+2:7/0 = 0
+1:8/0 = 0
+3:7/0 = 0
+4:7/0 = 0
+5:7/0 = 0
+3:8/0 = 0
+4:8/0 = 0
+5:8/0 = 0
+3:9/0 = 0
+4:9/0 = 0
+5:9/0 = 0
+6:5/0 = 0
+6:6/0 = 0
+6:7/0 = 0
+6:8/0 = 0
+7:7/0 = 0
+7:8/0 = 0
+0:9/0 = 0
+1:9/0 = 0
+2:9/0 = 0
+6:9/0 = 0
+7:9/0 = 0
+8:9/0 = 0
+9:9/0 = 0
+10:9/0 = 0
+11:9/0 = 0
+0:10/0 = 0
+1:10/0 = 0
+2:10/0 = 0
+3:10/0 = 0
+4:10/0 = 0
+5:10/0 = 0
+6:10/0 = 0
+7:10/0 = 0
+8:10/0 = 0
+
+[sub_resource type="TileSet" id="TileSet_u26ek"]
+resource_name = "SteamForge 128"
+tile_size = Vector2i(128, 128)
+physics_layer_0/collision_layer = 1
+terrain_set_0/mode = 0
+terrain_set_0/terrain_0/name = "Terrain 0"
+terrain_set_0/terrain_0/color = Color(0.7053626, 4.813075e-08, 0.3571283, 1)
+terrain_set_0/terrain_1/name = "Terrain 1"
+terrain_set_0/terrain_1/color = Color(0.5, 0.4375, 0.25, 1)
+terrain_set_0/terrain_2/name = "Terrain 2"
+terrain_set_0/terrain_2/color = Color(0.46875, 0.5, 0.25, 1)
+sources/0 = SubResource("TileSetAtlasSource_ujx23")
+sources/1 = SubResource("TileSetAtlasSource_rm0s2")
+sources/2 = SubResource("TileSetAtlasSource_gochl")
+sources/3 = SubResource("TileSetAtlasSource_lslj0")
+pattern_0 = SubResource("TileMapPattern_j7g2y")
+pattern_1 = SubResource("TileMapPattern_krqmf")
+pattern_2 = SubResource("TileMapPattern_lp31p")
+pattern_3 = SubResource("TileMapPattern_br32e")
+pattern_4 = SubResource("TileMapPattern_6vuby")
+pattern_5 = SubResource("TileMapPattern_40rtq")
+pattern_6 = SubResource("TileMapPattern_wifp7")
+pattern_7 = SubResource("TileMapPattern_n8dl1")
+pattern_8 = SubResource("TileMapPattern_tleq3")
+pattern_9 = SubResource("TileMapPattern_w8tm6")
+pattern_10 = SubResource("TileMapPattern_lds8l")
+pattern_11 = SubResource("TileMapPattern_tbhl1")
+pattern_12 = SubResource("TileMapPattern_6aa1t")
+pattern_13 = SubResource("TileMapPattern_sctt4")
+pattern_14 = SubResource("TileMapPattern_hjqkc")
+pattern_15 = SubResource("TileMapPattern_mrlh5")
+pattern_16 = SubResource("TileMapPattern_q62xj")
+pattern_17 = SubResource("TileMapPattern_bvqvn")
+pattern_18 = SubResource("TileMapPattern_t0qxm")
+pattern_19 = SubResource("TileMapPattern_7hkif")
+pattern_20 = SubResource("TileMapPattern_3kvbq")
+pattern_21 = SubResource("TileMapPattern_tlwh2")
+pattern_22 = SubResource("TileMapPattern_2ut45")
+pattern_23 = SubResource("TileMapPattern_ddahx")
+pattern_24 = SubResource("TileMapPattern_isrwb")
+pattern_25 = SubResource("TileMapPattern_eag78")
+pattern_26 = SubResource("TileMapPattern_i7n2g")
+pattern_27 = SubResource("TileMapPattern_ijwh8")
+pattern_28 = SubResource("TileMapPattern_4vuhg")
+pattern_29 = SubResource("TileMapPattern_x6b0w")
+pattern_30 = SubResource("TileMapPattern_m0xwb")
+pattern_31 = SubResource("TileMapPattern_bfel0")
+pattern_32 = SubResource("TileMapPattern_e5n6l")
+pattern_33 = SubResource("TileMapPattern_x0ane")
+pattern_34 = SubResource("TileMapPattern_pho8m")
+pattern_35 = SubResource("TileMapPattern_6se72")
+pattern_36 = SubResource("TileMapPattern_5gw1n")
+pattern_37 = SubResource("TileMapPattern_tsd4x")
+pattern_38 = SubResource("TileMapPattern_jocta")
+pattern_39 = SubResource("TileMapPattern_nu43n")
+pattern_40 = SubResource("TileMapPattern_ntaj3")
+pattern_41 = SubResource("TileMapPattern_yevj8")
+pattern_42 = SubResource("TileMapPattern_ved2i")
+pattern_43 = SubResource("TileMapPattern_hmg5c")
+pattern_44 = SubResource("TileMapPattern_b41i8")
+pattern_45 = SubResource("TileMapPattern_5vxhd")
+pattern_46 = SubResource("TileMapPattern_83bx3")
+pattern_47 = SubResource("TileMapPattern_1nw3s")
+pattern_48 = SubResource("TileMapPattern_eki4q")
+pattern_49 = SubResource("TileMapPattern_k2fjw")
+pattern_50 = SubResource("TileMapPattern_5gp72")
+pattern_51 = SubResource("TileMapPattern_4sdgp")
+pattern_52 = SubResource("TileMapPattern_lft36")
+pattern_53 = SubResource("TileMapPattern_hswwa")
+pattern_54 = SubResource("TileMapPattern_q8sii")
+pattern_55 = SubResource("TileMapPattern_glx3e")
+pattern_56 = SubResource("TileMapPattern_gh1ex")
+pattern_57 = SubResource("TileMapPattern_xa2f3")
+pattern_58 = SubResource("TileMapPattern_3nc77")
+pattern_59 = SubResource("TileMapPattern_ypech")
+pattern_60 = SubResource("TileMapPattern_mmynd")
+
+[node name="Area 1" type="Node2D" unique_id=1747134989]
+position = Vector2(-215, 850)
+
+[node name="ParallaxBackground" type="ParallaxBackground" parent="." unique_id=277363680]
+
+[node name="Langit" type="ParallaxLayer" parent="ParallaxBackground" unique_id=425286584]
+position = Vector2(-215, 850)
+motion_scale = Vector2(0.1, 1)
+motion_mirroring = Vector2(7004.8, 0)
+
+[node name="Perairan" type="Sprite2D" parent="ParallaxBackground/Langit" unique_id=708275448]
+position = Vector2(1696, -1021)
+scale = Vector2(0.995, 0.995)
+texture = ExtResource("1_ft05j")
+
+[node name="Perairan2" type="Sprite2D" parent="ParallaxBackground/Langit" unique_id=469283612]
+position = Vector2(1696, -1021)
+scale = Vector2(0.995, 0.995)
+texture = ExtResource("1_ft05j")
+offset = Vector2(3520, 0)
+
+[node name="Horizon" type="ParallaxLayer" parent="ParallaxBackground" unique_id=1387847516]
+position = Vector2(-215, 850)
+motion_scale = Vector2(0.3, 1)
+motion_mirroring = Vector2(7004.8, 0)
+
+[node name="Perairan" type="Sprite2D" parent="ParallaxBackground/Horizon" unique_id=181160336]
+position = Vector2(1696, -1021)
+scale = Vector2(0.995, 0.995)
+texture = ExtResource("2_ls6kb")
+
+[node name="Perairan2" type="Sprite2D" parent="ParallaxBackground/Horizon" unique_id=166718130]
+position = Vector2(1696, -1021)
+scale = Vector2(0.995, 0.995)
+texture = ExtResource("2_ls6kb")
+offset = Vector2(3520, 0)
+
+[node name="Mesin" type="ParallaxLayer" parent="ParallaxBackground" unique_id=1459176452]
+position = Vector2(-215, 850)
+motion_scale = Vector2(0.5, 1)
+motion_mirroring = Vector2(7004.8, 0)
+
+[node name="Perairan" type="Sprite2D" parent="ParallaxBackground/Mesin" unique_id=1265431733]
+position = Vector2(1696, -1021)
+scale = Vector2(0.995, 0.995)
+texture = ExtResource("3_ft05j")
+
+[node name="Perairan2" type="Sprite2D" parent="ParallaxBackground/Mesin" unique_id=1460109546]
+position = Vector2(1696, -1021)
+scale = Vector2(0.995, 0.995)
+texture = ExtResource("3_ft05j")
+offset = Vector2(3520, 0)
+
+[node name="Dermaga" type="ParallaxLayer" parent="ParallaxBackground" unique_id=1968736668]
+position = Vector2(-215, 850)
+motion_scale = Vector2(0.7, 1)
+motion_mirroring = Vector2(7004.8, 0)
+
+[node name="Perairan" type="Sprite2D" parent="ParallaxBackground/Dermaga" unique_id=1912649085]
+position = Vector2(1696, -1021)
+scale = Vector2(0.995, 0.995)
+texture = ExtResource("4_onvof")
+
+[node name="Perairan2" type="Sprite2D" parent="ParallaxBackground/Dermaga" unique_id=1801675823]
+position = Vector2(1696, -1021)
+scale = Vector2(0.995, 0.995)
+texture = ExtResource("4_onvof")
+offset = Vector2(3520, 0)
+
+[node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=1527933414]
+
+[node name="Start2" type="Sprite2D" parent="StaticBody2D" unique_id=1255650649]
+position = Vector2(383.00003, -424.00003)
+scale = Vector2(0.455, 0.455)
+texture = ExtResource("5_tnov3")
+
+[node name="Tile" type="Node2D" parent="." unique_id=1959028088]
+
+[node name="Tanah" type="TileMapLayer" parent="Tile" unique_id=1857717805]
+position = Vector2(24, 71)
+tile_map_data = PackedByteArray("AAABAP7/AAABAAEAAAACAP7/AAABAAEAAAADAP7/AAABAAEAAAAEAP7/AAABAAEAAAAFAP7/AAABAAEAAAAGAP7/AAABAAEAAAAHAP7/AAABAAEAAAAIAP7/AAABAAEAAAAJAP7/AAABAAEAAAAKAP7/AAABAAEAAAALAP7/AAABAAEAAAAMAP7/AAABAAEAAAANAP7/AAABAAEAAAAOAP7/AAABAAEAAAAPAP7/AAABAAEAAAAPAP3/AAABAAEAAAAOAP3/AAABAAEAAAANAP3/AAABAAEAAAAMAP3/AAABAAAAAAALAP3/AAABAAAAAAAKAP3/AAABAAAAAAAJAP3/AAABAAAAAAAIAP3/AAABAAAAAAAHAP3/AAABAAAAAAAGAP3/AAABAAAAAAAFAP3/AAABAAAAAAAEAP3/AAABAAAAAAADAP3/AAABAAAAAAACAP3/AAABAAAAAAABAP3/AAABAAAAAAAQAP3/AAABAAEAAAARAP3/AAABAAEAAAASAP3/AAABAAEAAAATAP3/AAABAAEAAAAUAP3/AAABAAEAAAAVAP3/AAABAAEAAAAWAP3/AAABAAEAAAAXAP3/AAABAAEAAAAQAP7/AAABAAEAAAARAP7/AAABAAEAAAASAP7/AAABAAEAAAATAP7/AAABAAEAAAAUAP7/AAABAAEAAAAVAP7/AAABAAEAAAAWAP7/AAABAAEAAAAXAP7/AAABAAEAAAAYAP7/AAABAAEAAAAYAP3/AAABAAEAAAAAAP3/AAABAAAAAAAAAP7/AAABAAEAAAAAAP//AAABAAEAAAABAP//AAABAAEAAAACAP//AAABAAEAAAADAP//AAABAAEAAAAEAP//AAABAAEAAAAFAP//AAABAAEAAAAGAP//AAABAAEAAAAHAP//AAABAAEAAAAIAP//AAABAAEAAAAJAP//AAABAAEAAAAKAP//AAABAAEAAAALAP//AAABAAEAAAAMAP//AAABAAEAAAANAP//AAABAAEAAAAOAP//AAABAAEAAAAPAP//AAABAAEAAAAQAP//AAABAAEAAAARAP//AAABAAEAAAASAP//AAABAAEAAAATAP//AAABAAEAAAAUAP//AAABAAEAAAAVAP//AAABAAEAAAAWAP//AAABAAEAAAAXAP//AAABAAEAAAAYAP//AAABAAEAAAAAAAAAAAABAAIAAAABAAAAAAABAAIAAAACAAAAAAABAAIAAAADAAAAAAABAAIAAAAEAAAAAAABAAIAAAAFAAAAAAABAAIAAAAGAAAAAAABAAIAAAAHAAAAAAABAAIAAAAIAAAAAAABAAIAAAAJAAAAAAABAAIAAAAKAAAAAAABAAIAAAALAAAAAAABAAIAAAAMAAAAAAABAAIAAAANAAAAAAABAAIAAAAOAAAAAAABAAIAAAAPAAAAAAABAAIAAAAQAAAAAAABAAIAAAARAAAAAAABAAIAAAASAAAAAAABAAIAAAATAAAAAAABAAIAAAAUAAAAAAABAAIAAAAVAAAAAAABAAIAAAAWAAAAAAABAAIAAAAXAAAAAAABAAIAAAAYAAAAAAABAAIAAAD///3/AAABAAEAAAD+//3/AAABAAEAAAD9//3/AAABAAEAAAD8//3/AAABAAEAAAD7//3/AAABAAEAAAD6//3/AAABAAEAAAD6//7/AAABAAEAAAD7//7/AAABAAEAAAD8//7/AAABAAEAAAD9//7/AAABAAEAAAD+//7/AAABAAEAAAD///7/AAABAAEAAAD6////AAABAAEAAAD7////AAABAAEAAAD8////AAABAAEAAAD9////AAABAAEAAAD+////AAABAAEAAAD/////AAABAAEAAAD6/wAAAAABAAIAAAD7/wAAAAABAAIAAAD8/wAAAAABAAIAAAD9/wAAAAABAAIAAAD+/wAAAAABAAIAAAD//wAAAAABAAIAAAAZAP3/AAABAAEAAAAaAP3/AAABAAEAAAAbAP3/AAABAAEAAAAcAP3/AAABAAEAAAAdAP3/AAABAAEAAAAeAP3/AAABAAEAAAAfAP3/AAABAAEAAAAgAP3/AAABAAEAAAAhAP3/AAABAAEAAAAiAP3/AAABAAEAAAAjAP3/AAABAAEAAAAkAP3/AAABAAEAAAAlAP3/AAABAAEAAAAmAP3/AAABAAEAAAAnAP3/AAABAAEAAAAoAP3/AAABAAEAAAApAP3/AAABAAEAAAAqAP3/AAABAAEAAAAZAAAAAAABAAIAAAAaAAAAAAABAAIAAAAbAAAAAAABAAIAAAAcAAAAAAABAAIAAAAdAAAAAAABAAIAAAAeAAAAAAABAAIAAAAfAAAAAAABAAIAAAAgAAAAAAABAAIAAAAhAAAAAAABAAIAAAAiAAAAAAABAAIAAAAjAAAAAAABAAIAAAAkAAAAAAABAAIAAAAlAAAAAAABAAIAAAAmAAAAAAABAAIAAAAnAAAAAAABAAIAAAAoAAAAAAABAAIAAAApAAAAAAABAAIAAAAqAAAAAAABAAIAAAAqAP//AAABAAEAAAAqAP7/AAABAAEAAAAZAP7/AAABAAEAAAAaAP7/AAABAAEAAAAbAP7/AAABAAEAAAAcAP7/AAABAAEAAAAdAP7/AAABAAEAAAAeAP7/AAABAAEAAAAfAP7/AAABAAEAAAAgAP7/AAABAAEAAAAhAP7/AAABAAEAAAAiAP7/AAABAAEAAAAjAP7/AAABAAEAAAAkAP7/AAABAAEAAAAlAP7/AAABAAEAAAAmAP7/AAABAAEAAAAnAP7/AAABAAEAAAAoAP7/AAABAAEAAAApAP7/AAABAAEAAAApAP//AAABAAEAAAAoAP//AAABAAEAAAAnAP//AAABAAEAAAAmAP//AAABAAEAAAAZAP//AAABAAEAAAAaAP//AAABAAEAAAAbAP//AAABAAEAAAAcAP//AAABAAEAAAAdAP//AAABAAEAAAAeAP//AAABAAEAAAAfAP//AAABAAEAAAAgAP//AAABAAEAAAAhAP//AAABAAEAAAAiAP//AAABAAEAAAAjAP//AAABAAEAAAAkAP//AAABAAEAAAAlAP//AAABAAEAAAD///z/AAACAAEAAAD///v/AAACAAEAAAD+//z/AAABAAEAAAD+//v/AAABAAEAAAD+//r/AAABAAEAAAD9//r/AAABAAEAAAD9//v/AAABAAEAAAD9//z/AAABAAEAAAD8//z/AAABAAEAAAD9//n/AAABAAEAAAD7//z/AAABAAEAAAD8//v/AAABAAEAAAD6//z/AAABAAEAAAD+//n/AAACAAEAAAD///r/AAACAAAAAAD+//j/AAACAAEAAAD+//f/AAACAAAAAAD9//f/AAABAAEAAAD9//j/AAABAAEAAAD8//f/AAABAAEAAAD8//j/AAABAAEAAAD8//n/AAABAAEAAAD8//b/AAABAAEAAAD9//b/AAACAAEAAAD8//r/AAABAAEAAAD7//v/AAABAAEAAAD7//r/AAABAAEAAAD7//n/AAABAAEAAAD7//j/AAABAAEAAAD7//f/AAABAAEAAAD6//n/AAABAAEAAAD6//r/AAABAAEAAAD6//v/AAABAAEAAAAOAPz/AAABAAAAAAAPAPz/AAABAAEAAAAQAPz/AAABAAEAAAARAPz/AAABAAEAAAASAPz/AAABAAEAAAATAPz/AAABAAEAAAAUAPz/AAABAAEAAAAVAPz/AAABAAEAAAAWAPz/AAABAAEAAAAXAPz/AAABAAEAAAAYAPz/AAABAAEAAAAZAPz/AAABAAEAAAAaAPz/AAABAAEAAAAbAPz/AAABAAEAAAAcAPz/AAABAAEAAAAdAPz/AAABAAEAAAAeAPz/AAABAAEAAAAfAPz/AAABAAEAAAAgAPz/AAABAAEAAAAhAPz/AAABAAEAAAAiAPz/AAABAAEAAAAjAPz/AAABAAEAAAAkAPz/AAABAAEAAAAlAPz/AAABAAEAAAAmAPz/AAABAAEAAAAnAPz/AAABAAEAAAAoAPz/AAABAAEAAAApAPz/AAABAAEAAAAqAPz/AAABAAEAAAAPAPv/AAAAAAAAAAAQAPv/AAABAAAAAAARAPv/AAABAAEAAAASAPv/AAABAAEAAAATAPv/AAABAAEAAAAUAPv/AAABAAEAAAAVAPv/AAABAAEAAAAWAPv/AAABAAEAAAAXAPv/AAABAAEAAAAYAPv/AAABAAEAAAAZAPv/AAABAAEAAAAaAPv/AAABAAEAAAAbAPv/AAABAAEAAAAcAPv/AAABAAEAAAAdAPv/AAABAAEAAAAeAPv/AAABAAEAAAAfAPv/AAABAAEAAAAgAPv/AAABAAEAAAAhAPv/AAABAAEAAAAiAPv/AAABAAEAAAAjAPv/AAABAAEAAAAkAPv/AAABAAEAAAAlAPv/AAABAAEAAAAmAPv/AAABAAEAAAAnAPv/AAABAAEAAAAoAPv/AAABAAEAAAApAPv/AAABAAEAAAAqAPv/AAABAAEAAAARAPr/AAAAAAAAAAASAPr/AAABAAAAAAATAPr/AAABAAAAAAAUAPr/AAABAAAAAAAVAPr/AAABAAAAAAAWAPr/AAABAAAAAAAXAPr/AAABAAAAAAAYAPr/AAABAAAAAAAZAPr/AAABAAAAAAAaAPr/AAABAAAAAAAbAPr/AAABAAAAAAAcAPr/AAABAAAAAAAdAPr/AAABAAAAAAAeAPr/AAABAAAAAAAfAPr/AAABAAAAAAAgAPr/AAABAAAAAAAhAPr/AAABAAAAAAAiAPr/AAABAAAAAAAjAPr/AAABAAAAAAAkAPr/AAABAAAAAAAlAPr/AAABAAAAAAAmAPr/AAABAAAAAAAnAPr/AAABAAAAAAAoAPr/AAABAAAAAAApAPr/AAABAAAAAAAqAPr/AAABAAAAAAANAPz/AAAAAAAAAAAbAPf/AwAHAAQAAAAbAPj/AwAHAAUAAAAbAPn/AwAHAAYAAAArAPr/AAABAAAAAAAsAPr/AAABAAAAAAAtAPr/AAABAAAAAAAuAPr/AAABAAAAAAAvAPr/AAABAAAAAAAwAPr/AAABAAAAAAAxAPr/AAABAAAAAAAyAPr/AAABAAAAAAAzAPr/AAABAAAAAAA0APr/AAABAAAAAAA1APr/AAABAAAAAAA2APr/AAABAAAAAAA3APr/AAABAAAAAAA4APr/AAABAAAAAAA5APr/AAABAAAAAAA6APr/AAABAAAAAAA7APr/AAABAAAAAAA8APr/AAACAAAAAAArAPv/AAABAAEAAAAsAPv/AAABAAEAAAAtAPv/AAABAAEAAAAuAPv/AAABAAEAAAAvAPv/AAABAAEAAAAwAPv/AAABAAEAAAAxAPv/AAABAAEAAAAyAPv/AAABAAEAAAAzAPv/AAABAAEAAAA0APv/AAABAAEAAAA1APv/AAABAAEAAAA2APv/AAABAAEAAAA3APv/AAABAAEAAAA4APv/AAABAAEAAAA5APv/AAABAAEAAAA6APv/AAABAAEAAAA7APv/AAABAAEAAAA8APv/AAABAAEAAAA8APz/AAABAAEAAAA7APz/AAABAAEAAAA6APz/AAABAAEAAAA5APz/AAABAAEAAAA4APz/AAABAAEAAAA3APz/AAABAAEAAAA2APz/AAABAAEAAAA1APz/AAABAAEAAAA0APz/AAABAAEAAAAzAPz/AAABAAEAAAAyAPz/AAABAAEAAAAxAPz/AAABAAEAAAAwAPz/AAABAAEAAAAvAPz/AAABAAEAAAAuAPz/AAABAAEAAAAtAPz/AAABAAEAAAAsAPz/AAABAAEAAAArAPz/AAABAAEAAAArAP3/AAABAAEAAAAsAP3/AAABAAEAAAAtAP3/AAABAAEAAAAuAP3/AAABAAEAAAAvAP3/AAABAAEAAAAwAP3/AAABAAEAAAAxAP3/AAABAAEAAAAyAP3/AAABAAEAAAAzAP3/AAABAAEAAAA0AP3/AAABAAEAAAA1AP3/AAABAAEAAAA2AP3/AAABAAEAAAA3AP3/AAABAAEAAAA4AP3/AAABAAEAAAA5AP3/AAABAAEAAAA6AP3/AAABAAEAAAA7AP3/AAABAAEAAAA8AP3/AAABAAEAAAA7AP7/AAABAAEAAAA6AP7/AAABAAEAAAA5AP7/AAABAAEAAAA4AP7/AAABAAEAAAA3AP7/AAABAAEAAAA2AP7/AAABAAEAAAA1AP7/AAABAAEAAAA0AP7/AAABAAEAAAAzAP7/AAABAAEAAAAyAP7/AAABAAEAAAAxAP7/AAABAAEAAAAwAP7/AAABAAEAAAAvAP7/AAABAAEAAAAuAP7/AAABAAEAAAAtAP7/AAABAAEAAAAsAP7/AAABAAEAAAArAP7/AAABAAEAAAArAP//AAABAAEAAAAsAP//AAABAAEAAAAtAP//AAABAAEAAAAuAP//AAABAAEAAAAvAP//AAABAAEAAAAwAP//AAABAAEAAAAxAP//AAABAAEAAAAyAP//AAABAAEAAAAzAP//AAABAAEAAAA0AP//AAABAAEAAAA1AP//AAABAAEAAAA2AP//AAABAAEAAAA3AP//AAABAAEAAAA4AP//AAABAAEAAAA5AP//AAABAAEAAAA6AP//AAABAAEAAAA7AP//AAABAAEAAAA8AP//AAABAAEAAAA8AP7/AAABAAEAAAA8AAAAAAABAAIAAAA7AAAAAAABAAIAAAA6AAAAAAABAAIAAAA5AAAAAAABAAIAAAA4AAAAAAABAAIAAAA3AAAAAAABAAIAAAA2AAAAAAABAAIAAAA1AAAAAAABAAIAAAA0AAAAAAABAAIAAAAzAAAAAAABAAIAAAAyAAAAAAABAAIAAAArAAAAAAABAAIAAAAsAAAAAAABAAIAAAAtAAAAAAABAAIAAAAuAAAAAAABAAIAAAAvAAAAAAABAAIAAAAwAAAAAAABAAIAAAAxAAAAAAABAAIAAAAvAPf/AwAHAAQAAAAvAPj/AwAHAAUAAAAvAPn/AwAHAAYAAAA9APv/AAABAAAAAAA+APv/AAACAAAAAAA9APz/AAABAAEAAAA+APz/AAABAAEAAAA/APz/AAABAAAAAABAAPz/AAABAAAAAABBAPz/AAACAAAAAAA9AP3/AAABAAEAAAA+AP3/AAABAAEAAAA/AP3/AAABAAEAAABAAP3/AAABAAEAAABBAP3/AAABAAEAAAA+AP7/AAABAAEAAAA9AP7/AAABAAEAAAA/AP7/AAABAAEAAABAAP7/AAABAAEAAABBAP7/AAABAAEAAAA9AP//AAABAAEAAAA+AP//AAABAAEAAAA/AP//AAABAAEAAABAAP//AAABAAEAAABBAP//AAABAAEAAAA9AAAAAAABAAIAAAA+AAAAAAABAAIAAAA/AAAAAAABAAIAAABAAAAAAAABAAIAAABBAAAAAAABAAIAAABCAP3/AAABAAAAAABDAP3/AAABAAAAAABEAP3/AAABAAAAAABFAP3/AAABAAAAAABGAP3/AAABAAAAAABHAP3/AAABAAAAAABIAP3/AAABAAAAAABJAP3/AAABAAAAAABCAP7/AAABAAEAAABDAP7/AAABAAEAAABEAP7/AAABAAEAAABFAP7/AAABAAEAAABGAP7/AAABAAEAAABHAP7/AAABAAEAAABIAP7/AAABAAEAAABJAP7/AAABAAEAAABJAP//AAABAAEAAABJAAAAAAABAAIAAABIAAAAAAABAAIAAABHAAAAAAABAAIAAABGAAAAAAABAAIAAABFAAAAAAABAAIAAABEAAAAAAABAAIAAABDAAAAAAABAAIAAABCAAAAAAABAAIAAABCAP//AAABAAEAAABDAP//AAABAAEAAABEAP//AAABAAEAAABFAP//AAABAAEAAABGAP//AAABAAEAAABHAP//AAABAAEAAABIAP//AAABAAEAAABKAAAAAAABAAIAAABLAAAAAAABAAIAAABMAAAAAAABAAIAAABNAAAAAAABAAIAAABOAAAAAAABAAIAAABPAAAAAAABAAIAAABQAAAAAAABAAIAAABRAAAAAAABAAIAAABSAAAAAAABAAIAAABTAAAAAAABAAIAAABUAAAAAAABAAIAAABVAAAAAAABAAIAAABWAAAAAAABAAIAAABXAAAAAAABAAIAAABYAAAAAAABAAIAAABZAAAAAAABAAIAAABaAAAAAAABAAIAAABbAAAAAAACAAIAAABbAP//AAACAAEAAABbAP7/AAACAAEAAABbAP3/AAACAAAAAABaAP3/AAABAAAAAABZAP3/AAABAAAAAABYAP3/AAABAAAAAABXAP3/AAABAAAAAABWAP3/AAABAAAAAABVAP3/AAABAAAAAABUAP3/AAABAAAAAABTAP3/AAABAAAAAABSAP3/AAABAAAAAABRAP3/AAABAAAAAABQAP3/AAABAAAAAABPAP3/AAABAAAAAABOAP3/AAABAAAAAABNAP3/AAABAAAAAABMAP3/AAABAAAAAABLAP3/AAABAAAAAABKAP3/AAABAAAAAABKAP7/AAABAAEAAABLAP7/AAABAAEAAABMAP7/AAABAAEAAABNAP7/AAABAAEAAABOAP7/AAABAAEAAABPAP7/AAABAAEAAABQAP7/AAABAAEAAABRAP7/AAABAAEAAABSAP7/AAABAAEAAABTAP7/AAABAAEAAABUAP7/AAABAAEAAABVAP7/AAABAAEAAABWAP7/AAABAAEAAABXAP7/AAABAAEAAABYAP7/AAABAAEAAABZAP7/AAABAAEAAABaAP7/AAABAAEAAABaAP//AAABAAEAAABZAP//AAABAAEAAABYAP//AAABAAEAAABXAP//AAABAAEAAABWAP//AAABAAEAAABVAP//AAABAAEAAABUAP//AAABAAEAAABTAP//AAABAAEAAABSAP//AAABAAEAAABRAP//AAABAAEAAABLAP//AAABAAEAAABKAP//AAABAAEAAABMAP//AAABAAEAAABNAP//AAABAAEAAABOAP//AAABAAEAAABPAP//AAABAAEAAABQAP//AAABAAEAAABAAPv/AwAHAAYAAABAAPX/AwAHAAQAAABAAPb/AwAHAAUAAABAAPf/AwAHAAUAAABAAPj/AwAHAAUAAABAAPn/AwAHAAUAAABAAPr/AwAHAAUAAAAlAPf/AwAHAAQAAAAlAPj/AwAHAAUAAAAlAPn/AwAHAAYAAABHAPz/AwAHAAYAAABHAPX/AwAHAAQAAABHAPb/AwAHAAUAAABHAPf/AwAHAAUAAABHAPj/AwAHAAUAAABHAPn/AwAHAAUAAABHAPr/AwAHAAUAAABHAPv/AwAHAAUAAABNAPb/AwAHAAUAAABNAPf/AwAHAAUAAABNAPj/AwAHAAUAAABNAPn/AwAHAAUAAABNAPr/AwAHAAUAAABNAPv/AwAHAAUAAABNAPz/AwAHAAYAAABNAPX/AwAHAAQAAABUAPz/AwAHAAYAAABUAPX/AwAHAAQAAABUAPb/AwAHAAUAAABUAPf/AwAHAAUAAABUAPj/AwAHAAUAAABUAPn/AwAHAAUAAABUAPr/AwAHAAUAAABUAPv/AwAHAAUAAAD8//X/AAABAAEAAAD9//X/AAACAAEAAAD9//T/AAACAAAAAAD8//T/AAABAAAAAAD7//T/AAABAAAAAAD6//T/AAAAAAAAAAD6//X/AAAAAAEAAAD6//b/AAABAAEAAAD6//f/AAABAAEAAAD6//j/AAABAAEAAAD7//X/AAABAAEAAAD7//b/AAABAAEAAAD5//f/AAABAAEAAAD5//j/AAABAAEAAAD5//n/AAABAAEAAAD5//r/AAABAAEAAAD5//v/AAABAAEAAAD5//z/AAABAAEAAAD5//3/AAABAAEAAAD5//7/AAABAAEAAAD4//7/AAABAAEAAAD4////AAABAAEAAAD4/wAAAAABAAIAAAD5/wAAAAABAAIAAAD5////AAABAAEAAAD4//3/AAABAAEAAAD4//z/AAABAAEAAAD4//v/AAABAAEAAAD4//r/AAABAAEAAAD4//n/AAABAAEAAAD4//j/AAABAAEAAAD4//f/AAABAAEAAAD3//f/AAAAAAAAAAD3//j/AAAAAAEAAAD3//n/AAAAAAEAAAD3//r/AAAAAAEAAAD3//v/AAAAAAEAAAD3//z/AAAAAAEAAAD3//3/AAAAAAEAAAD3//7/AAAAAAEAAAD3////AAAAAAEAAAD3/wAAAAAAAAIAAAD5//b/AAABAAAAAAD4//b/AAAAAAAAAAA=")
+tile_set = SubResource("TileSet_u26ek")
+
+[node name="Pagar" type="TileMapLayer" parent="Tile" unique_id=1851923328]
+z_index = 2
+position = Vector2(24, 71)
+tile_map_data = PackedByteArray("AAAIAP//AAABAAEAAAAbAPb/AwAAAAQAAAAcAPb/AwABAAQAAAAdAPb/AwACAAQAAAAeAPb/AwAAAAQAAAAfAPb/AwABAAQAAAAgAPb/AwACAAQAAAAhAPb/AwAAAAQAAAAiAPb/AwABAAQAAAAjAPb/AwACAAQAAAAkAPb/AwAAAAQAAAAlAPb/AwABAAQAAAAmAPb/AwACAAQAAAAnAPb/AwAAAAQAAAAoAPb/AwABAAQAAAApAPb/AwACAAQAAAAqAPb/AwAAAAQAAAArAPb/AwABAAQAAAAsAPb/AwACAAQAAAAtAPb/AwAAAAQAAAAuAPb/AwABAAQAAAAvAPb/AwACAAQAAABAAPT/AwAAAAQAAABBAPT/AwABAAQAAABCAPT/AwACAAQAAABDAPT/AwAAAAQAAABEAPT/AwABAAQAAABFAPT/AwACAAQAAABGAPT/AwAAAAQAAABHAPT/AwABAAQAAABIAPT/AwACAAQAAABJAPT/AwAAAAQAAABKAPT/AwABAAQAAABLAPT/AwACAAQAAABMAPT/AwAAAAQAAABNAPT/AwABAAQAAABOAPT/AwACAAQAAABPAPT/AwAAAAQAAABQAPT/AwABAAQAAABRAPT/AwACAAQAAABSAPT/AwAAAAQAAABTAPT/AwABAAQAAABUAPT/AwACAAQAAAA=")
+tile_set = SubResource("TileSet_u26ek")
+
+[node name="Platform" type="TileMapLayer" parent="Tile" unique_id=2085488833]
+position = Vector2(24, 71)
+tile_map_data = PackedByteArray("AAAIAP//AAABAAEAAAAHAPP/AAAAAAQAAAAIAPP/AAABAAQAAAAJAPP/AAACAAQAAAAKAPP/AAADAAQAAAAHAPT/AAAAAAUAAAAIAPT/AAABAAUAAAAJAPT/AAACAAUAAAAWAPb/AAAAAAQAAAAXAPb/AAABAAQAAAAYAPb/AAACAAQAAAAWAPf/AAAAAAUAAAAXAPf/AAABAAUAAAAYAPf/AAACAAUAAAAZAPb/AAADAAQAAAARAPX/AAAAAAQAAAASAPX/AAABAAQAAAATAPX/AAACAAQAAAARAPb/AAAAAAUAAAASAPb/AAABAAUAAAATAPb/AAACAAUAAAAUAPX/AAADAAQAAAAMAPT/AAAAAAQAAAANAPT/AAABAAQAAAAOAPT/AAACAAQAAAAMAPX/AAAAAAUAAAANAPX/AAABAAUAAAAOAPX/AAACAAUAAAAPAPT/AAADAAQAAABAAPv/AwAHAAYAAAAxAPf/AgADAAIAAAAyAPf/AgAEAAIAAAAzAPf/AgAHAAIAAAA1APj/AgADAAIAAAA2APj/AgAFAAIAAAA3APj/AgAHAAIAAAA+APT/AgAHAAIAAAA9APT/AgAGAAIAAAA8APT/AgAFAAIAAAAzAPX/AgADAAIAAAA0APX/AgAEAAIAAAA1APX/AgAFAAIAAAA2APX/AgAGAAIAAAA3APX/AgAHAAIAAAA5APT/AgADAAIAAAA6APT/AgAEAAIAAAA7APT/AgAFAAIAAAA=")
+tile_set = SubResource("TileSet_u26ek")
+
+[node name="Player" parent="." unique_id=1061179774 instance=ExtResource("6_iamw5")]
+z_index = 1
+position = Vector2(4075, -1554)
+knockback_force_x = 650.0
+knockback_force_y = -600.0
+stun_duration = 0.8
+
+[node name="musuh" type="Node2D" parent="." unique_id=585378190]
+
+[node name="Kepiting3" parent="musuh" unique_id=376954670 instance=ExtResource("7_0aio0")]
+position = Vector2(9466, -561)
+
+[node name="Kepiting4" parent="musuh" unique_id=1821585644 instance=ExtResource("7_0aio0")]
+position = Vector2(10643, -1623)
+
+[node name="Kepiting" parent="." unique_id=1107915262 instance=ExtResource("7_0aio0")]
+position = Vector2(5563.0005, -1381.0001)

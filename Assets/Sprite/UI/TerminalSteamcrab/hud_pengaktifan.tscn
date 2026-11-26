@@ -1,0 +1,271 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://Assets/Sprite/UI/TerminalSteamcrab/panel_terminal_steamcrab.gd" id="1_panel"]
+[ext_resource type="Script" path="res://Assets/Scripts/steamcrab_servis.gd" id="2_robot"]
+
+[node name="HUDPengaktifan" type="CanvasLayer"]
+process_mode = 3
+layer = 8
+visible = false
+script = ExtResource("1_panel")
+
+[node name="Tirai" type="ColorRect" parent="."]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.025, 0.055, 0.067, 0.83)
+
+[node name="Panel" type="Panel" parent="."]
+offset_left = 0.0
+offset_top = 0.0
+offset_right = 1032.0
+offset_bottom = 567.0
+texture_filter = 2
+
+[node name="Aksen" type="ColorRect" parent="Panel"]
+offset_left = 2.0
+offset_top = 2.0
+offset_right = 1030.0
+offset_bottom = 7.0
+mouse_filter = 2
+color = Color(0.64, 0.42, 0.28, 1)
+
+[node name="Pengantar" type="Label" parent="Panel"]
+offset_left = 30.0
+offset_top = 14.0
+offset_right = 405.0
+offset_bottom = 43.0
+mouse_filter = 2
+vertical_alignment = 1
+text = "TERMINAL SERVIS"
+
+[node name="Judul" type="Label" parent="Panel"]
+offset_left = 28.0
+offset_top = 36.0
+offset_right = 718.0
+offset_bottom = 87.0
+mouse_filter = 2
+vertical_alignment = 1
+text = "Bedah Steamcrab"
+
+[node name="Tutup" type="Button" parent="Panel"]
+offset_left = 885.0
+offset_top = 34.0
+offset_right = 1002.0
+offset_bottom = 76.0
+text = "Tutup · Esc"
+
+[node name="Garis" type="ColorRect" parent="Panel"]
+offset_left = 29.0
+offset_top = 99.0
+offset_right = 1003.0
+offset_bottom = 100.0
+mouse_filter = 2
+color = Color(0.29, 0.40, 0.41, 1)
+
+[node name="Ikhtisar" type="Panel" parent="Panel"]
+offset_left = 29.0
+offset_top = 119.0
+offset_right = 383.0
+offset_bottom = 465.0
+mouse_filter = 2
+
+[node name="Grid" type="Node2D" parent="Panel/Ikhtisar"]
+
+[node name="Steamcrab" type="Node2D" parent="Panel/Ikhtisar"]
+texture_filter = 1
+position = Vector2(177, 291)
+scale = Vector2(1.16, 1.16)
+script = ExtResource("2_robot")
+
+[node name="NamaUnit" type="Label" parent="Panel/Ikhtisar"]
+offset_left = 16.0
+offset_top = 12.0
+offset_right = 338.0
+offset_bottom = 44.0
+mouse_filter = 2
+vertical_alignment = 1
+text = "STEAMCRAB PENGANGKUT"
+
+[node name="Jumlah" type="Label" parent="Panel/Ikhtisar"]
+offset_left = 16.0
+offset_top = 303.0
+offset_right = 338.0
+offset_bottom = 335.0
+mouse_filter = 2
+vertical_alignment = 1
+text = "0 / 3 subsistem aktif"
+horizontal_alignment = 1
+
+[node name="Kaki" type="Panel" parent="Panel"]
+offset_left = 400.0
+offset_top = 119.0
+offset_right = 1003.0
+offset_bottom = 229.0
+mouse_filter = 2
+
+[node name="Lampu" type="ColorRect" parent="Panel/Kaki"]
+offset_left = 1.0
+offset_top = 8.0
+offset_right = 5.0
+offset_bottom = 102.0
+mouse_filter = 2
+color = Color(0.95, 0.71, 0.47, 1)
+
+[node name="Nama" type="Label" parent="Panel/Kaki"]
+offset_left = 20.0
+offset_top = 12.0
+offset_right = 250.0
+offset_bottom = 47.0
+mouse_filter = 2
+vertical_alignment = 1
+text = "Kaki"
+
+[node name="Kondisi" type="Label" parent="Panel/Kaki"]
+offset_left = 20.0
+offset_top = 59.0
+offset_right = 108.0
+offset_bottom = 88.0
+mouse_filter = 2
+vertical_alignment = 1
+text = "RUSAK"
+horizontal_alignment = 1
+
+[node name="Rincian" type="Label" parent="Panel/Kaki"]
+offset_left = 122.0
+offset_top = 52.0
+offset_right = 428.0
+offset_bottom = 92.0
+mouse_filter = 2
+vertical_alignment = 1
+autowrap_mode = 3
+
+[node name="Saklar" type="CheckButton" parent="Panel/Kaki"]
+offset_left = 454.0
+offset_top = 29.0
+offset_right = 582.0
+offset_bottom = 81.0
+disabled = true
+text = "Mati"
+
+[node name="Capit" type="Panel" parent="Panel"]
+offset_left = 400.0
+offset_top = 237.0
+offset_right = 1003.0
+offset_bottom = 347.0
+mouse_filter = 2
+
+[node name="Lampu" type="ColorRect" parent="Panel/Capit"]
+offset_left = 1.0
+offset_top = 8.0
+offset_right = 5.0
+offset_bottom = 102.0
+mouse_filter = 2
+color = Color(0.95, 0.71, 0.47, 1)
+
+[node name="Nama" type="Label" parent="Panel/Capit"]
+offset_left = 20.0
+offset_top = 12.0
+offset_right = 250.0
+offset_bottom = 47.0
+mouse_filter = 2
+vertical_alignment = 1
+text = "Capit"
+
+[node name="Kondisi" type="Label" parent="Panel/Capit"]
+offset_left = 20.0
+offset_top = 59.0
+offset_right = 108.0
+offset_bottom = 88.0
+mouse_filter = 2
+vertical_alignment = 1
+text = "RUSAK"
+horizontal_alignment = 1
+
+[node name="Rincian" type="Label" parent="Panel/Capit"]
+offset_left = 122.0
+offset_top = 52.0
+offset_right = 428.0
+offset_bottom = 92.0
+mouse_filter = 2
+vertical_alignment = 1
+autowrap_mode = 3
+
+[node name="Saklar" type="CheckButton" parent="Panel/Capit"]
+offset_left = 454.0
+offset_top = 29.0
+offset_right = 582.0
+offset_bottom = 81.0
+disabled = true
+text = "Mati"
+
+[node name="Boiler" type="Panel" parent="Panel"]
+offset_left = 400.0
+offset_top = 355.0
+offset_right = 1003.0
+offset_bottom = 465.0
+mouse_filter = 2
+
+[node name="Lampu" type="ColorRect" parent="Panel/Boiler"]
+offset_left = 1.0
+offset_top = 8.0
+offset_right = 5.0
+offset_bottom = 102.0
+mouse_filter = 2
+color = Color(0.95, 0.71, 0.47, 1)
+
+[node name="Nama" type="Label" parent="Panel/Boiler"]
+offset_left = 20.0
+offset_top = 12.0
+offset_right = 250.0
+offset_bottom = 47.0
+mouse_filter = 2
+vertical_alignment = 1
+text = "Boiler"
+
+[node name="Kondisi" type="Label" parent="Panel/Boiler"]
+offset_left = 20.0
+offset_top = 59.0
+offset_right = 108.0
+offset_bottom = 88.0
+mouse_filter = 2
+vertical_alignment = 1
+text = "RUSAK"
+horizontal_alignment = 1
+
+[node name="Rincian" type="Label" parent="Panel/Boiler"]
+offset_left = 122.0
+offset_top = 52.0
+offset_right = 428.0
+offset_bottom = 92.0
+mouse_filter = 2
+vertical_alignment = 1
+autowrap_mode = 3
+
+[node name="Saklar" type="CheckButton" parent="Panel/Boiler"]
+offset_left = 454.0
+offset_top = 29.0
+offset_right = 582.0
+offset_bottom = 81.0
+disabled = true
+text = "Mati"
+
+[node name="Arahan" type="Label" parent="Panel"]
+offset_left = 30.0
+offset_top = 493.0
+offset_right = 730.0
+offset_bottom = 542.0
+mouse_filter = 2
+vertical_alignment = 1
+text = "Perbaiki bagian yang rusak di dek."
+autowrap_mode = 3
+
+[node name="Jalankan" type="Button" parent="Panel"]
+offset_left = 786.0
+offset_top = 486.0
+offset_right = 1003.0
+offset_bottom = 544.0
+disabled = true
+text = "Jalankan"

@@ -1,0 +1,29 @@
+[gd_scene format=3 uid="uid://8fq6wv1ow218"]
+
+[ext_resource type="Script" uid="uid://bno1l5apjprrd" path="res://Assets/Scripts/platform_vertikal.gd" id="1_a4efa"]
+[ext_resource type="Texture2D" uid="uid://bhrxst87f4ymm" path="res://Assets/Sprite/TileSets/Area1/part2.png" id="2_ripk6"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_uj04i"]
+atlas = ExtResource("2_ripk6")
+region = Rect2(1407, 251, 127, 103)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_uj04i"]
+size = Vector2(254, 34)
+
+[node name="platformVertikal" type="AnimatableBody2D" unique_id=1197761527]
+position = Vector2(151, 56)
+sync_to_physics = false
+script = ExtResource("1_a4efa")
+metadata/_edit_group_ = true
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=287280885]
+position = Vector2(-64.5, 18.5)
+texture = SubResource("AtlasTexture_uj04i")
+
+[node name="Sprite2D2" type="Sprite2D" parent="." unique_id=1232017740]
+position = Vector2(62.5, 18.5)
+texture = SubResource("AtlasTexture_uj04i")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=73444507]
+position = Vector2(-1, -7)
+shape = SubResource("RectangleShape2D_uj04i")

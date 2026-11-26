@@ -1,0 +1,22 @@
+[gd_scene format=3 uid="uid://cgjqirjqgi5pl"]
+
+[ext_resource type="Script" uid="uid://c42h8cw5qdwk8" path="res://Assets/Scripts/platform_horizontal.gd" id="1_pfoxb"]
+[ext_resource type="Texture2D" uid="uid://b527y4odl5dlc" path="res://Assets/Sprite/TileSets/Area1/part3.png" id="2_2j4ue"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_d5rub"]
+atlas = ExtResource("2_2j4ue")
+region = Rect2(768, 652, 384, 101)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_4r31t"]
+size = Vector2(384, 67)
+
+[node name="PlatformHorizontal" type="AnimatableBody2D" unique_id=988696995]
+sync_to_physics = false
+script = ExtResource("1_pfoxb")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=495535010]
+texture = SubResource("AtlasTexture_d5rub")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=30683824]
+position = Vector2(0, -11.5)
+shape = SubResource("RectangleShape2D_4r31t")

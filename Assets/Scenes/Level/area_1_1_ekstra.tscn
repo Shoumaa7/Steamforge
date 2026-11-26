@@ -1,0 +1,80 @@
+[gd_scene format=4]
+
+[ext_resource type="TileSet" uid="uid://cx5ad0n1paqdp" path="res://Assets/Sprite/TileSets/Area1/area1.tres" id="1_tileset"]
+[ext_resource type="PackedScene" uid="uid://cgjqirjqgi5pl" path="res://Assets/Scenes/Mekanik/platform_horizontal.tscn" id="2_platform"]
+[ext_resource type="PackedScene" uid="uid://b1584shosa2ri" path="res://Assets/Scenes/Musuh/kepiting.tscn" id="3_kepiting"]
+[ext_resource type="Script" uid="uid://di74ywuakjbqw" path="res://Assets/Scripts/checkpoint.gd" id="4_cp"]
+[ext_resource type="Script" uid="uid://bqxjgqfev5d12" path="res://Assets/Scripts/steam_vent.gd" id="5_vent"]
+[ext_resource type="Script" uid="uid://bejysl73ubtej" path="res://Assets/Scripts/bounce_pad.gd" id="6_pad"]
+
+[node name="Area1-1-Ekstra" type="Node2D"]
+metadata/_edit_group_ = true
+
+[node name="TanahEkstra" type="TileMapLayer" parent="."]
+z_index = 1
+tile_map_data = PackedByteArray("AADxAAEAAAAAAAAAAADxAAIAAAABAAEAAADyAAEAAAABAAAAAADyAAIAAAABAAEAAADzAAAAAAAAAAAAAADzAAEAAAABAAEAAADzAAIAAAABAAEAAAD0AAAAAAABAAAAAAD0AAEAAAABAAEAAAD0AAIAAAABAAEAAAD1AAAAAAABAAAAAAD1AAEAAAABAAEAAAD1AAIAAAABAAEAAAD2AAAAAAACAAAAAAD2AAEAAAABAAEAAAD2AAIAAAABAAEAAAD3AAEAAAABAAAAAAD3AAIAAAABAAEAAAD4AAEAAAACAAAAAAD4AAIAAAABAAEAAAAZAQEAAAAAAAAAAAAZAQIAAAABAAEAAAAaAQEAAAABAAAAAAAaAQIAAAABAAEAAAAbAQEAAAACAAAAAAAbAQIAAAABAAEAAAA9AQEAAAAAAAAAAAA9AQIAAAABAAEAAAA+AQEAAAACAAAAAAA+AQIAAAACAAEAAABKAQEAAAAAAAAAAABKAQIAAAABAAEAAABLAQEAAAABAAAAAABLAQIAAAABAAEAAABMAQAAAAAAAAAAAABMAQEAAAABAAEAAABMAQIAAAABAAEAAABNAQAAAAABAAAAAABNAQEAAAABAAEAAABNAQIAAAABAAEAAABOAQAAAAABAAAAAABOAQEAAAABAAEAAABOAQIAAAABAAEAAABPAQAAAAACAAAAAABPAQEAAAACAAEAAABPAQIAAAABAAEAAAA=")
+tile_set = ExtResource("1_tileset")
+
+[node name="DekEkstra" type="TileMapLayer" parent="."]
+z_index = 2
+position = Vector2(0, 8.78)
+tile_map_data = PackedByteArray("AAD2AP//AAAAAAQAAAD3AP//AAABAAQAAAD4AP//AAACAAQAAAD5AP//AAADAAQAAAD2AAAAAAAAAAUAAAD3AAAAAAABAAUAAAD4AAAAAAACAAUAAAAeAf//AAAAAAQAAAAfAf//AAABAAQAAAAgAf//AAADAAQAAAAeAQAAAAAAAAUAAAAfAQAAAAABAAUAAAAgAQAAAAACAAUAAAA=")
+tile_set = ExtResource("1_tileset")
+
+[node name="DekorEkstra" type="TileMapLayer" parent="."]
+tile_map_data = PackedByteArray("AAD5AAAAAwAHAAQAAAD5AAEAAwAHAAYAAAAeAQAAAwAHAAQAAAAeAQEAAwAHAAYAAAAgAQAAAwAHAAQAAAAgAQEAAwAHAAYAAAA=")
+tile_set = ExtResource("1_tileset")
+collision_enabled = false
+
+[node name="Mekanik" type="Node2D" parent="."]
+
+[node name="CP9" type="Area2D" parent="Mekanik" groups=["mekanik"]]
+position = Vector2(38700, 256)
+collision_layer = 0
+monitorable = false
+script = ExtResource("4_cp")
+
+[node name="CP10" type="Area2D" parent="Mekanik" groups=["mekanik"]]
+position = Vector2(42230, 256)
+collision_layer = 0
+monitorable = false
+script = ExtResource("4_cp")
+
+[node name="Uap12" type="Area2D" parent="Mekanik" groups=["mekanik"]]
+z_index = 1
+position = Vector2(31424, 0)
+collision_layer = 0
+monitorable = false
+script = ExtResource("5_vent")
+fase = 1.0
+
+[node name="Uap13" type="Area2D" parent="Mekanik" groups=["mekanik"]]
+z_index = 1
+position = Vector2(42800, 0)
+collision_layer = 0
+monitorable = false
+script = ExtResource("5_vent")
+fase = 2.0
+
+[node name="PegasPulau1" type="Area2D" parent="Mekanik" groups=["mekanik"]]
+position = Vector2(36224, 128)
+collision_layer = 0
+monitorable = false
+script = ExtResource("6_pad")
+
+[node name="PlatformInjak" parent="Mekanik" instance=ExtResource("2_platform")]
+position = Vector2(41054, 301)
+mode_gerak = 1
+kecepatan = 150.0
+arah_awal = 1
+
+[node name="Musuh" type="Node2D" parent="."]
+
+[node name="KepitingBukit" parent="Musuh" groups=["enemy"] instance=ExtResource("3_kepiting")]
+position = Vector2(31950, 190)
+scale = Vector2(0.62, 0.62)
+tower_shoot_interval = 3.4
+tower_butuh_deteksi_player = true
+patrol_distance = 120.0
+kecepatan_proyektil_override = 310.0
+waktu_hidup_proyektil_override = 2.0

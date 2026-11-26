@@ -1,0 +1,45 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://Assets/Sprite/Objek/Penanda/KunciEmpatPilar/papan_penunjuk_kunci.gd" id="1_script"]
+
+[node name="PapanPenunjukKunci" type="Node2D"]
+texture_filter = 2
+script = ExtResource("1_script")
+
+[node name="Papan" type="Sprite2D" parent="."]
+position = Vector2(0, -69.5)
+scale = Vector2(0.28, 0.5)
+
+[node name="IkonKunci" type="TextureRect" parent="."]
+offset_left = -94.0
+offset_top = -120.0
+offset_right = 18.0
+offset_bottom = -56.0
+mouse_filter = 2
+expand_mode = 1
+stretch_mode = 5
+
+[node name="IkonKunciTambahan" type="TextureRect" parent="."]
+visible = false
+offset_left = -24.0
+offset_top = -120.0
+offset_right = 88.0
+offset_bottom = -56.0
+mouse_filter = 2
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Panah" type="Node2D" parent="."]
+position = Vector2(101, -91)
+
+[node name="Tepi" type="Line2D" parent="Panah"]
+points = PackedVector2Array(-24, -9, -1, -9, -1, -22, 24, 0, -1, 22, -1, 9, -24, 9)
+width = 4.0
+default_color = Color(0.027, 0.047, 0.05, 1)
+closed = true
+joint_mode = 2
+antialiased = true
+
+[node name="Isi" type="Polygon2D" parent="Panah"]
+polygon = PackedVector2Array(-24, -9, -1, -9, -1, -22, 24, 0, -1, 22, -1, 9, -24, 9)
+antialiased = true

@@ -1,0 +1,199 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://Assets/Scripts/proyektil_player.gd" id="1_script"]
+[ext_resource type="Texture2D" uid="uid://c7httargw2s5e" path="res://Assets/Sprite/player/Proyektil/proyektil.png" id="2_tex"]
+
+[sub_resource type="AtlasTexture" id="A00"]
+atlas = ExtResource("2_tex")
+region = Rect2(0, 0, 128, 128)
+
+[sub_resource type="AtlasTexture" id="A01"]
+atlas = ExtResource("2_tex")
+region = Rect2(128, 0, 128, 128)
+
+[sub_resource type="AtlasTexture" id="A02"]
+atlas = ExtResource("2_tex")
+region = Rect2(256, 0, 128, 128)
+
+[sub_resource type="AtlasTexture" id="A03"]
+atlas = ExtResource("2_tex")
+region = Rect2(384, 0, 128, 128)
+
+[sub_resource type="AtlasTexture" id="A04"]
+atlas = ExtResource("2_tex")
+region = Rect2(512, 0, 128, 128)
+
+[sub_resource type="AtlasTexture" id="A05"]
+atlas = ExtResource("2_tex")
+region = Rect2(640, 0, 128, 128)
+
+[sub_resource type="AtlasTexture" id="A06"]
+atlas = ExtResource("2_tex")
+region = Rect2(768, 0, 128, 128)
+
+[sub_resource type="AtlasTexture" id="A07"]
+atlas = ExtResource("2_tex")
+region = Rect2(896, 0, 128, 128)
+
+[sub_resource type="AtlasTexture" id="A08"]
+atlas = ExtResource("2_tex")
+region = Rect2(0, 128, 128, 128)
+
+[sub_resource type="AtlasTexture" id="A09"]
+atlas = ExtResource("2_tex")
+region = Rect2(128, 128, 128, 128)
+
+[sub_resource type="AtlasTexture" id="A10"]
+atlas = ExtResource("2_tex")
+region = Rect2(256, 128, 128, 128)
+
+[sub_resource type="AtlasTexture" id="A11"]
+atlas = ExtResource("2_tex")
+region = Rect2(384, 128, 128, 128)
+
+[sub_resource type="AtlasTexture" id="A12"]
+atlas = ExtResource("2_tex")
+region = Rect2(512, 128, 128, 128)
+
+[sub_resource type="AtlasTexture" id="A13"]
+atlas = ExtResource("2_tex")
+region = Rect2(640, 128, 128, 128)
+
+[sub_resource type="AtlasTexture" id="A14"]
+atlas = ExtResource("2_tex")
+region = Rect2(768, 128, 128, 128)
+
+[sub_resource type="AtlasTexture" id="A15"]
+atlas = ExtResource("2_tex")
+region = Rect2(896, 128, 128, 128)
+
+[sub_resource type="AtlasTexture" id="A16"]
+atlas = ExtResource("2_tex")
+region = Rect2(0, 256, 128, 128)
+
+[sub_resource type="AtlasTexture" id="A17"]
+atlas = ExtResource("2_tex")
+region = Rect2(128, 256, 128, 128)
+
+[sub_resource type="AtlasTexture" id="A18"]
+atlas = ExtResource("2_tex")
+region = Rect2(256, 256, 128, 128)
+
+[sub_resource type="AtlasTexture" id="A19"]
+atlas = ExtResource("2_tex")
+region = Rect2(384, 256, 128, 128)
+
+[sub_resource type="AtlasTexture" id="A20"]
+atlas = ExtResource("2_tex")
+region = Rect2(512, 256, 128, 128)
+
+[sub_resource type="AtlasTexture" id="A21"]
+atlas = ExtResource("2_tex")
+region = Rect2(640, 256, 128, 128)
+
+[sub_resource type="AtlasTexture" id="A22"]
+atlas = ExtResource("2_tex")
+region = Rect2(768, 256, 128, 128)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_proj"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("A00")
+}, {
+"duration": 1.0,
+"texture": SubResource("A01")
+}, {
+"duration": 1.0,
+"texture": SubResource("A02")
+}, {
+"duration": 1.0,
+"texture": SubResource("A03")
+}],
+"loop": false,
+"name": &"muncul",
+"speed": 30.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("A04")
+}, {
+"duration": 1.0,
+"texture": SubResource("A05")
+}, {
+"duration": 1.0,
+"texture": SubResource("A06")
+}, {
+"duration": 1.0,
+"texture": SubResource("A07")
+}, {
+"duration": 1.0,
+"texture": SubResource("A08")
+}, {
+"duration": 1.0,
+"texture": SubResource("A09")
+}, {
+"duration": 1.0,
+"texture": SubResource("A10")
+}, {
+"duration": 1.0,
+"texture": SubResource("A11")
+}, {
+"duration": 1.0,
+"texture": SubResource("A12")
+}, {
+"duration": 1.0,
+"texture": SubResource("A13")
+}, {
+"duration": 1.0,
+"texture": SubResource("A14")
+}, {
+"duration": 1.0,
+"texture": SubResource("A15")
+}, {
+"duration": 1.0,
+"texture": SubResource("A16")
+}, {
+"duration": 1.0,
+"texture": SubResource("A17")
+}],
+"loop": true,
+"name": &"terbang",
+"speed": 30.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("A18")
+}, {
+"duration": 1.0,
+"texture": SubResource("A19")
+}, {
+"duration": 1.0,
+"texture": SubResource("A20")
+}, {
+"duration": 1.0,
+"texture": SubResource("A21")
+}, {
+"duration": 1.0,
+"texture": SubResource("A22")
+}],
+"loop": false,
+"name": &"hancur",
+"speed": 30.0
+}]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_proj"]
+radius = 36.0
+
+[node name="ProyektilPlayer" type="Area2D"]
+z_index = 1
+collision_mask = 4294967295
+script = ExtResource("1_script")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+texture_filter = 1
+sprite_frames = SubResource("SpriteFrames_proj")
+animation = &"terbang"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("CircleShape2D_proj")

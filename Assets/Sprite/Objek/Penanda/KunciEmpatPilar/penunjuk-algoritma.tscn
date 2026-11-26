@@ -1,0 +1,7 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://Assets/Sprite/Objek/Penanda/KunciEmpatPilar/papan_penunjuk_kunci.tscn" id="1_papan"]
+
+[node name="PenunjukAlgoritma" instance=ExtResource("1_papan")]
+pilar = 3
+arah = 2

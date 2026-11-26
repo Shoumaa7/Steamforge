@@ -1,0 +1,13 @@
+[gd_resource type="Resource" format=3 uid="uid://m1yh62cx5767"]
+
+[ext_resource type="Script" uid="uid://cs4nruhro1wj2" path="res://Assets/Scripts/inventori_awal.gd" id="1_inventori"]
+
+[resource]
+script = ExtResource("1_inventori")
+jumlah_item = Dictionary[StringName, int]({
+&"bebas_cooldown": 1,
+&"capit": 1,
+&"pemulih_hp": 1,
+&"serpihan_kepiting": 10,
+&"tombak": 1
+})

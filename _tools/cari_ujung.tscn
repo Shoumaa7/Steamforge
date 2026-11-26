@@ -1,0 +1,6 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://_tools/cari_ujung.gd" id="1"]
+
+[node name="CariUjung" type="Node"]
+script = ExtResource("1")

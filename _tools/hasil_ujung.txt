@@ -1,0 +1,4 @@
+setting: ukuran=777x542 bbox x:83..670 y:212..329 (lebar=588 tinggi=118)
+exit: ukuran=1920x1080 bbox x:2..1908 y:338..718 (lebar=1907 tinggi=381)
+play sheet ukuran=4096x896
+play frame0: ukuran=512x224 bbox x:17..486 y:17..202 (lebar=470 tinggi=186)

@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://3n5dx1trbkgh"]
+
+[ext_resource type="Script" uid="uid://bv4hpr572aoye" path="res://Assets/Scripts/Prototipe/pipa_uap_berirama.gd" id="1_skrip"]
+[ext_resource type="PackedScene" uid="uid://cgediatxvsmql" path="res://Assets/Scenes/player.tscn" id="2_player"]
+
+[node name="PipaUapBerirama" type="Node2D" unique_id=1323075449]
+script = ExtResource("1_skrip")
+
+[node name="Player" parent="." unique_id=953203784 instance=ExtResource("2_player")]
+position = Vector2(-516, -22)

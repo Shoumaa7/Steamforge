@@ -1,0 +1,20 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://Assets/Scripts/lampu_berirama_stasiun.gd" id="1_stasiun"]
+
+[sub_resource type="Gradient" id="Gradient_lensa"]
+offsets = PackedFloat32Array(0, 0.46, 1)
+colors = PackedColorArray(1, 1, 1, 1, 1, 1, 1, 0.5, 1, 1, 1, 0)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_lensa"]
+gradient = SubResource("Gradient_lensa")
+width = 128
+height = 128
+fill = 1
+fill_from = Vector2(0.5, 0.5)
+fill_to = Vector2(1, 0.5)
+
+[node name="SuarPasang" type="Node2D"]
+texture_filter = 2
+script = ExtResource("1_stasiun")
+cahaya = SubResource("GradientTexture2D_lensa")

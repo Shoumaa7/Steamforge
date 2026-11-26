@@ -1,0 +1,168 @@
+[gd_scene format=3 uid="uid://ce5ywyd1gyqca"]
+
+[ext_resource type="Script" uid="uid://cp4o0kb4rsclj" path="res://Assets/Scripts/tantangan_algoritma.gd" id="algoritma"]
+[ext_resource type="Texture2D" uid="uid://dwc4pd5okxlxb" path="res://Assets/Sprite/Objek/RobotDermaga/peti-pemberat.png" id="balok"]
+[ext_resource type="Script" uid="uid://drwjqrur241no" path="res://Assets/Sprite/Objek/RobotDermaga/balok_algoritma.gd" id="balok_fx"]
+[ext_resource type="Texture2D" uid="uid://uwfrcduhpop4" path="res://Assets/Sprite/Objek/StasiunDekomposisi/brankas-kunci.png" id="brankas"]
+[ext_resource type="Script" uid="uid://bn3mebepfjtie" path="res://Assets/Sprite/Objek/RobotDermaga/kepiting_algoritma.gd" id="kepiting_fx"]
+[ext_resource type="Texture2D" uid="uid://bi1l3utq1ra7o" path="res://Assets/Sprite/Objek/GerbangEmpatPilar/kunci-algoritma.png" id="kunci"]
+[ext_resource type="Texture2D" uid="uid://cf37xcfr7i7cf" path="res://Assets/Sprite/Musuh/Kepiting/walk.png" id="musuh"]
+[ext_resource type="Script" uid="uid://dyk87yomovijg" path="res://Assets/Scripts/rel_robot_dermaga.gd" id="rel"]
+[ext_resource type="Texture2D" uid="uid://do67akbqrjo83" path="res://Assets/Sprite/Objek/RobotDermaga/robot-dermaga-roda.png" id="robot"]
+[ext_resource type="Shader" uid="uid://bwcn5ohnaxt4c" path="res://Assets/Sprite/Objek/RobotDermaga/roda_robot.gdshader" id="roda"]
+[ext_resource type="Texture2D" uid="uid://3gr50wyhue7w" path="res://Assets/Sprite/Objek/StasiunDekomposisi/panel-daya.png" id="terminal"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_roda"]
+resource_local_to_scene = true
+shader = ExtResource("roda")
+shader_parameter/sudut_roda = 0.0
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_musuh"]
+atlas = ExtResource("musuh")
+region = Rect2(0, 0, 512, 448)
+filter_clip = true
+
+[node name="LintasanRobotDermaga" type="Node2D" unique_id=1773303973]
+process_mode = 3
+script = ExtResource("algoritma")
+
+[node name="KonsolProgram" type="Sprite2D" parent="." unique_id=1578376179]
+texture_filter = 2
+position = Vector2(-214, -70.68)
+scale = Vector2(0.93, 0.93)
+texture = ExtResource("terminal")
+
+[node name="Rel" type="Node2D" parent="." unique_id=1659886372]
+texture_filter = 2
+
+[node name="RelAwal" type="Node2D" parent="Rel" unique_id=1645365407]
+script = ExtResource("rel")
+jumlah_petak = 2
+
+[node name="RelBarat" type="Node2D" parent="Rel" unique_id=235726435]
+position = Vector2(1440, 0)
+script = ExtResource("rel")
+jumlah_petak = 5
+
+[node name="RelTimur" type="Node2D" parent="Rel" unique_id=481489017]
+position = Vector2(4320, 0)
+script = ExtResource("rel")
+jumlah_petak = 5
+
+[node name="RelTujuan" type="Node2D" parent="Rel" unique_id=1739758972]
+position = Vector2(7200, 0)
+script = ExtResource("rel")
+jumlah_petak = 3
+
+[node name="Perangkat" type="Node2D" parent="." unique_id=1827112912]
+texture_filter = 2
+
+[node name="RobotDermaga" type="Node2D" parent="Perangkat" unique_id=162342163]
+z_index = 2
+position = Vector2(240, -156)
+
+[node name="SpriteSiaga" type="Sprite2D" parent="Perangkat/RobotDermaga" unique_id=672756354]
+material = SubResource("ShaderMaterial_roda")
+position = Vector2(0, -75.6)
+scale = Vector2(0.54, 0.54)
+texture = ExtResource("robot")
+
+[node name="Sasaran" type="Node2D" parent="Perangkat" unique_id=570636654]
+
+[node name="Balok1" type="Node2D" parent="Perangkat/Sasaran" unique_id=792800182]
+position = Vector2(2160, -156)
+script = ExtResource("balok_fx")
+metadata/petak = 4
+
+[node name="Gambar" type="Sprite2D" parent="Perangkat/Sasaran/Balok1" unique_id=1825783115]
+position = Vector2(0, -87)
+scale = Vector2(0.58, 0.58)
+texture = ExtResource("balok")
+
+[node name="Kepiting1" type="Node2D" parent="Perangkat/Sasaran" unique_id=1927086248]
+position = Vector2(3120, -156)
+script = ExtResource("kepiting_fx")
+metadata/petak = 6
+
+[node name="Siaga" type="Sprite2D" parent="Perangkat/Sasaran/Kepiting1" unique_id=1649525111]
+position = Vector2(3.15, -88.65)
+scale = Vector2(0.45, 0.45)
+texture = SubResource("AtlasTexture_musuh")
+flip_h = true
+
+[node name="Hancur" type="AnimatedSprite2D" parent="Perangkat/Sasaran/Kepiting1" unique_id=1426452352]
+visible = false
+position = Vector2(3.15, -88.65)
+scale = Vector2(0.45, 0.45)
+flip_h = true
+
+[node name="Kepiting2" type="Node2D" parent="Perangkat/Sasaran" unique_id=1153021472]
+position = Vector2(5040, -156)
+script = ExtResource("kepiting_fx")
+metadata/petak = 10
+
+[node name="Siaga" type="Sprite2D" parent="Perangkat/Sasaran/Kepiting2" unique_id=1803143934]
+position = Vector2(3.15, -88.65)
+scale = Vector2(0.45, 0.45)
+texture = SubResource("AtlasTexture_musuh")
+flip_h = true
+
+[node name="Hancur" type="AnimatedSprite2D" parent="Perangkat/Sasaran/Kepiting2" unique_id=140012741]
+visible = false
+position = Vector2(3.15, -88.65)
+scale = Vector2(0.45, 0.45)
+flip_h = true
+
+[node name="Balok2" type="Node2D" parent="Perangkat/Sasaran" unique_id=947759212]
+position = Vector2(5520, -156)
+script = ExtResource("balok_fx")
+metadata/petak = 11
+
+[node name="Gambar" type="Sprite2D" parent="Perangkat/Sasaran/Balok2" unique_id=308116573]
+position = Vector2(0, -87)
+scale = Vector2(0.58, 0.58)
+texture = ExtResource("balok")
+
+[node name="Kepiting3" type="Node2D" parent="Perangkat/Sasaran" unique_id=1203118047]
+position = Vector2(7920, -156)
+script = ExtResource("kepiting_fx")
+metadata/petak = 16
+
+[node name="Siaga" type="Sprite2D" parent="Perangkat/Sasaran/Kepiting3" unique_id=1798475634]
+position = Vector2(3.15, -88.65)
+scale = Vector2(0.45, 0.45)
+texture = SubResource("AtlasTexture_musuh")
+flip_h = true
+
+[node name="Hancur" type="AnimatedSprite2D" parent="Perangkat/Sasaran/Kepiting3" unique_id=319309228]
+visible = false
+position = Vector2(3.15, -88.65)
+scale = Vector2(0.45, 0.45)
+flip_h = true
+
+[node name="TerminalTujuan" type="Sprite2D" parent="Perangkat" unique_id=978814858]
+position = Vector2(8472, -243.99998)
+scale = Vector2(1.18, 1.18)
+texture = ExtResource("terminal")
+
+[node name="TurunRel" type="Marker2D" parent="Perangkat" unique_id=1986646414]
+position = Vector2(8700, -156)
+
+[node name="Mendarat" type="Marker2D" parent="Perangkat" unique_id=1031412431]
+position = Vector2(8914, 5)
+
+[node name="AmbilKunci" type="Marker2D" parent="Perangkat" unique_id=457571960]
+position = Vector2(9211, 0)
+
+[node name="BrankasKunci" type="Node2D" parent="Perangkat" unique_id=1486086886]
+position = Vector2(9451, 0)
+
+[node name="Badan" type="Sprite2D" parent="Perangkat/BrankasKunci" unique_id=214453492]
+position = Vector2(0, -137.5)
+scale = Vector2(1.25, 1.25)
+texture = ExtResource("brankas")
+
+[node name="Kunci" type="Sprite2D" parent="Perangkat/BrankasKunci" unique_id=1531057398]
+position = Vector2(0, -163)
+scale = Vector2(0.79, 0.79)
+texture = ExtResource("kunci")
